@@ -2,95 +2,155 @@
 title: "Software voor huisartsenpraktijken: HIS, triage en AI"
 slug: software-huisartsenpraktijk-his-triage-ai-overzicht
 date: "2026-07-07"
-excerpt: "Welke software heeft je huisartsenpraktijk echt nodig? Een helder overzicht van de drie lagen, HIS, digitale triage en AI-assistentie, en hoe je kiest."
+excerpt: "Welke software heeft je huisartsenpraktijk nodig? Het HIS, de digitale voordeur met triagevoorbereiding, AI-assistentie en wat je elke leverancier vraagt."
 image: "/images/blog/software-huisartsenpraktijk-his-triage-ai-overzicht.jpg"
 authorSlug: "tim-van-der-lee"
-tags: ["Software", "Automatisering"]
+tags: ["Software", "HIS"]
 cluster: "automatisering"
+updated: "2026-12-04"
 ---
 
-Het is maandagochtend acht uur. De telefoon staat roodgloeiend, de assistente heeft drie lijnen tegelijk en de wachtkamer loopt vol. Ergens tussen de herhaalrecepten en de spoedvragen door moet er ook nog getriageerd worden. Veel praktijken proberen dit op te lossen door er software bij te kopen: een triage-tool hier, een belsysteem daar, een patiëntportaal erbij. Het resultaat is een verzameling losse tools die niet met elkaar praten.
+Het is maandagochtend 8.00 uur. De telefoon staat roodgloeiend, de assistente heeft 3 lijnen tegelijk en de wachtkamer loopt vol. Tussen de herhaalrecepten en de spoedvragen door moet er ook nog uitgevraagd worden. Veel praktijken lossen dit op door er software bij te kopen: een triagetool hier, een belsysteem daar, een patiëntportaal erbij. Het resultaat is een verzameling losse tools die niet met elkaar praten.
 
-De kern van het probleem is dat praktijksoftware zelden als één geheel wordt bekeken. Toch valt bijna alles wat je nodig hebt uiteen in drie duidelijke lagen. Als je die lagen begrijpt, koop je geen los speelgoed meer, maar bouw je een systeem waarin elke stap de volgende voedt. In dit overzicht lopen we de drie lagen langs, laten we zien wat elke laag doet, en geven we je vijf vragen om te kiezen wat jouw praktijk echt nodig heeft.
+Software voor een huisartsenpraktijk valt uiteen in 3 lagen: het HIS als fundament, de digitale voordeur die de instroom voorbereidt en de AI-assistentie die telefoon en administratie ontlast. Wie die lagen kent, koopt geen losse tools meer, maar bouwt een systeem waarin elke stap de volgende voedt.
 
-## De drie lagen van je praktijksoftware
+## In het kort
 
-Elke moderne huisartsenpraktijk draait, of je het nu zo noemt of niet, op drie lagen:
+- **3 lagen:** het huisartsinformatiesysteem (dossier, receptuur, declaratie), de digitale voordeur (portaal, e-consult, triagevoorbereiding) en AI-assistentie (telefoon, chat, verslaglegging, opvolging).
+- **Het HIS wissel je zelden.** De winst in bereikbaarheid zit in wat erop aansluit en hoe goed dat koppelt.
+- **Digitale triage blijft achter:** huisartsen schatten dat gemiddeld 40 procent van de triage digitaal zou kunnen, terwijl dat over 2025 11 procent was. Het NHG spreekt sinds september 2026 van digitale triagevoorbereiding.
+- **AI is al in gebruik:** in 2025 gebruikte 57 procent van de huisartsen een of meer AI-toepassingen.
+- **Stel elke leverancier dezelfde 6 vragen**, over NEN 7510, de verwerkersovereenkomst, de koppeling met je HIS en wat er met je gegevens gebeurt als je opzegt.
 
-1. **Het registratiefundament (HIS):** waar het medisch dossier en de zorgadministratie leven.
-2. **De instroomlaag (digitale triage):** die bepaalt welke patiënt welke route krijgt.
-3. **De ontlastingslaag (AI-assistentie):** die de telefoon, de herhaalrecepten en de veelgestelde vragen opvangt.
+## De 3 lagen van je praktijksoftware
 
-De fout die de meeste praktijken maken is dat ze in laag 2 of 3 investeren zonder na te denken over hoe die aansluit op laag 1. Een triage-tool die niet terugschrijft naar je HIS levert dubbel werk op. Slimme [workflow automatisering voor huisartsen](/automatisering) begint daarom altijd bij de vraag: hoe laat ik deze lagen naar elkaar doorschrijven in plaats van naast elkaar draaien?
+Elke huisartsenpraktijk draait op 3 lagen, ook als niemand ze zo noemt:
 
-![Balie van een huisartsenpraktijk met een computer en een telefoon, rustige professionele sfeer](/images/blog/software-huisartsenpraktijk-his-triage-ai-overzicht-2.jpg)
+1. **Het registratiefundament (HIS):** waar het medisch dossier en de zorgadministratie staan.
+2. **De digitale voordeur:** website, patiëntportaal en vragenlijsten die de instroom voorbereiden voordat iemand belt.
+3. **De ontlastingslaag (AI-assistentie):** die de telefoon, de praktische vragen, de verslaglegging en de opvolging opvangt.
+
+De fout die je het vaakst ziet: investeren in laag 2 of 3 zonder te kijken hoe die aansluit op laag 1. Een tool die niet terugschrijft naar je HIS levert dubbel werk op, want iemand moet de gegevens alsnog overtypen. Goede [workflow automatisering voor huisartsen](/automatisering) begint daarom bij de vraag hoe deze lagen naar elkaar doorschrijven in plaats van naast elkaar te draaien.
 
 ## Laag 1: het HIS, je registratiefundament
 
-Het huisartsinformatiesysteem, of HIS, is de basis waar alles omheen wordt gebouwd. Hierin staat het medisch dossier, de episodes, de correspondentie, de receptuur en de declaratie. In Nederland zijn de bekende systemen onder meer Medicom, Promedico en CGM Huisarts. Ze doen grotendeels hetzelfde, maar verschillen in gebruiksgemak, integratiemogelijkheden en hoe open ze zijn voor koppelingen met andere software.
+Het huisartsinformatiesysteem, of HIS, is de basis waar alle andere software voor huisartsen omheen wordt gebouwd. Waar een ziekenhuis met een EPD werkt, draait praktijksoftware voor huisartsen om het HIS. Het is geen laag die je vaak wisselt, en het is ook niet de laag die je telefoondruk oplost. Het is het fundament.
 
-Voor dit overzicht is één ding belangrijk: je HIS is geen laag die je vaak wisselt, en het is ook niet de laag die je telefoondruk oplost. Het is het fundament. De winst in bereikbaarheid en werkdruk zit in wat je erbovenop zet en hoe goed dat koppelt. Overweeg je toch een overstap of een eerste keuze, dan hebben we de systemen los vergeleken in ons overzicht van [het beste HIS-systeem voor 2026](/blog/beste-his-systeem-2026). Kies hier op koppelbaarheid: hoe makkelijker je HIS data uitwisselt, hoe meer je uit laag 2 en 3 haalt.
+### Wat er in je HIS-systeem staat
 
-## Laag 2: digitale triage, de instroom sturen
+- Het medisch dossier met episodes en contacten
+- Correspondentie met specialisten en de huisartsenpost
+- Receptuur en medicatieoverzicht
+- De declaratie richting zorgverzekeraars
+- De agenda, in veel praktijken ook voor de praktijkondersteuner
 
-Triage bepaalt welke patiënt met welke urgentie welke route krijgt. Digitale triage-tools nemen een deel van dat uitvraagwerk over, zodat de assistente niet elk telefoongesprek helemaal handmatig hoeft te doorlopen. Het landschap valt uiteen in een paar categorieën:
+### Waarop je een HIS kiest
 
-- **De poortwachter:** tools als Moet ik naar de dokter (MINDD) laten de patiënt vooraf een gestructureerde zelftriage doen.
-- **De slimme assistent:** systemen als Spreekuur.nl en Quin ondersteunen de anamnese en de consultvoorbereiding.
-- **Portaal-integraties:** oplossingen die de triage koppelen aan je bestaande patiëntportaal.
+De bekende systemen doen grotendeels hetzelfde, maar verschillen in gebruiksgemak, contractvorm en hoe open ze zijn voor koppelingen. Overweeg je een overstap of een eerste keuze, kijk dan naar 3 dingen: hoe makkelijk het systeem gegevens uitwisselt met andere software, hoe lang je vastzit aan het contract en hoe je je gegevens meekrijgt als je ooit vertrekt. De systemen zelf hebben we naast elkaar gezet in [ons overzicht van HIS-systemen voor 2026](/blog/beste-his-systeem-2026). Kies hier op koppelbaarheid: hoe makkelijker je HIS gegevens uitwisselt, hoe meer je uit laag 2 en 3 haalt.
 
-Belangrijk: digitale triage neemt de medische beslissing niet over. De arts en de assistente blijven eindverantwoordelijk; de tool structureert alleen de instroom en levert de uitvraag alvast aan. Er is inmiddels ook een aparte prestatie Digitale Triage waarmee de inzet vergoed kan worden, dus de businesscase is voor veel praktijken gunstiger dan een paar jaar geleden. Wil je de opties naast elkaar zien, dan zetten we [de vier triage-modellen op een rij](/blog/digitale-triage-huisarts-4-modellen-2026) in een apart artikel.
+## Laag 2: de digitale voordeur en triagevoorbereiding
 
-## Laag 3: AI-assistentie, de telefoon en admin ontlasten
+De digitale voordeur is de online ingang van je praktijk. Via je website of het patiëntportaal kan een patiënt eerst zijn klacht invoeren en informatie vinden, voordat hij belt. Het RIVM noemt daarbij digitale triage, online vragenlijsten, terugbelverzoeken en informatie over spoed en zelfzorg. Een portaal biedt vaak meer: afspraken maken of wijzigen, e-consulten, herhaalrecepten aanvragen en inzage in medische gegevens.
 
-Dit is de laag waar de directe werkdrukwinst zit, en tegelijk de laag die het vaakst ontbreekt. AI-assistentie vangt op wat nu op het bordje van de assistente belandt:
+### Waar praktijken nu staan
 
-- **AI-telefonist:** een [ai telefonist voor huisartsen](/voice-ai) neemt op als alle lijnen bezet zijn, herkent de vraag, en handelt eenvoudige zaken zoals een afspraak verzetten of een herhaalrecept zelf af. De maandagochtendpiek wordt zo opgevangen zonder dat er een patiënt in de wacht blijft hangen.
-- **Chatbot op de website:** vangt veelgestelde vragen (openingstijden, hoe vraag ik een herhaalrecept aan, wanneer bel ik de spoedlijn) 24 uur per dag af, zodat die vragen niet als telefoontje binnenkomen.
-- **Automatische opvolging:** afspraakherinneringen, no-show-preventie en receptbevestigingen die vanzelf via WhatsApp of SMS lopen.
+De Monitor Digitale Zorg van het RIVM, het Nivel en het National eHealth Living Lab laat over 2025 een duidelijk gat zien. Huisartsen schatten dat gemiddeld 40 procent van de triage digitaal zou kunnen, terwijl dat in de praktijk 11 procent was. Van de patiënten in onderzoek van Patiëntenfederatie Nederland en Vliegwiel gaf 8 procent aan dat digitale triage mogelijk is bij de eigen huisarts.
 
-De sleutel is dat deze laag terugschrijft naar je HIS en samenwerkt met je triage. Een afspraak die de AI-telefonist maakt, hoort meteen in de agenda te staan, niet op een geeltje. Dat is precies waar een goede [crm voor huisartsen](/crm) als data-laag onder de AI-assistentie bijhoudt wie wanneer waarover contact had, zodat niets tussen wal en schip valt. En omdat het om patiëntgegevens gaat, is een AVG-proof opzet met de juiste verwerkersafspraken hier geen bijzaak maar een voorwaarde.
+Het e-consult is wel ingeburgerd: 76 procent van de huisartsen gebruikt het dagelijks. En 60 tot 74 procent van de patiënten gebruikt weleens een patiëntportaal. De voordeur staat dus open, alleen de stap van vragenlijst naar voorbereide uitvraag wordt nog weinig gezet.
 
-## Hoe de drie lagen samenwerken
+### Triagevoorbereiding, geen triage
 
-Terug naar die maandagochtend. In een praktijk waar de drie lagen op elkaar aansluiten, ziet die ochtend er anders uit. Een patiënt met keelpijn doet online een zelftriage (laag 2), die de urgentie inschat en de uitvraag alvast klaarzet. Belt diezelfde patiënt toch, dan neemt de AI-telefonist op als de lijn bezet is (laag 3), verzet een afspraak of plant er een in, en die afspraak staat direct in het HIS (laag 1). De assistente ziet het overzicht in plaats van drie losse rinkelende lijnen.
+In september 2026 nam het NHG een nieuw standpunt in: het spreekt voortaan van digitale triagevoorbereiding in plaats van digitale triage. Dat woord klopt met wat de software doet. Hij zet de antwoorden van de patiënt gestructureerd klaar, zodat de assistente niet bij nul begint. De beoordeling blijft bij de assistente en de huisarts. Volgens dezelfde factsheet kan op basis van de beschikbare informatie nog niet worden vastgesteld of digitale triage in de huisartsenpraktijk meerwaarde heeft. Wil je de opties naast elkaar zien, dan staan [de 4 triagemodellen op een rij](/blog/digitale-triage-huisarts-4-modellen-2026) in een apart artikel.
 
-Geen van de lagen doet in z'n eentje het werk. Het HIS zonder ontlastingslaag laat de telefoondruk staan. Een AI-telefonist zonder koppeling naar het HIS levert losse aantekeningen op. Triage zonder terugschrijven is dubbel werk. De winst zit in de aansluiting.
+## Laag 3: AI-assistentie voor telefoon en administratie
 
-## Zo kies je: 5 vragen voor je praktijk
+![Laag 3: AI-assistentie voor telefoon en administratie](/images/blog/software-huisartsenpraktijk-his-triage-ai-overzicht-2.jpg)
 
-Voordat je iets aanschaft, beantwoord deze vijf vragen. Ze bepalen welke laag voor jou nu de meeste winst oplevert.
+Dit is de laag waar de direct merkbare ontlasting zit, en tegelijk de laag die het vaakst ontbreekt of los draait. In 2025 gebruikte 57 procent van de huisartsen een of meer AI-toepassingen, vooral om informatie op te zoeken. AI-assistentie vangt op wat nu op het bordje van de assistente belandt.
 
-| Vraag | Als het antwoord ja is |
+### De telefoon: een AI-telefonist voor de piek
+
+Een [ai telefonist voor huisartsen](/voice-ai) neemt op als alle lijnen bezet zijn of buiten de telefoonuren. Hij vraagt waar het gesprek over gaat, noteert een herhaalrecept-aanvraag of een terugbelverzoek en zet die klaar voor de assistente. Een praktische vraag beantwoorden, zoals de openingstijden op 2e kerstdag, kan hij zelf. Een afspraak verzetten kan hij alleen als hij aan je agenda gekoppeld is; anders zet hij ook dat verzoek klaar voor de assistente. Een medische inschatting maakt hij niet: een vraag over klachten gaat naar de assistente. De spoedlijn houd je buiten de AI-telefonist, zodat een beller met spoed altijd direct een mens spreekt.
+
+Sinds 2 augustus 2026 gelden de transparantieregels van de Europese AI-verordening. De Autoriteit Persoonsgegevens noemt als voorbeeld juist de AI-stemassistent van een huisartsenpraktijk: die meldt aan het begin van het gesprek dat de beller met een AI-systeem praat.
+
+### De website: een chatbot voor praktische vragen
+
+Een chatbot op de website beantwoordt de vragen die nu als telefoontje binnenkomen: hoe vraag ik een herhaalrecept aan, wanneer bel ik de spoedlijn, hoe schrijf ik me in. Hij doet dat 24 uur per dag, met de antwoorden die de praktijk zelf heeft vastgelegd. Een medische vraag stuurt hij door naar het e-consult of de assistente.
+
+### Verslaglegging: spraakgestuurd rapporteren
+
+Volgens Nivel-cijfers in dezelfde factsheet zet 36 procent van de praktijken AI-ondersteund spraakgestuurd rapporteren in, en wil nog eens 41 procent dat graag. De software luistert mee met het consult en maakt een conceptverslag, dat de huisarts controleert voordat het in het HIS komt.
+
+### Opvolging: herinneringen en bevestigingen
+
+Afspraakherinneringen, bevestigingen van een herhaalrecept en een bericht na een gemiste afspraak lopen vanzelf via sms, WhatsApp of e-mail. De sleutel is dat deze laag terugschrijft naar je HIS of je agenda. Een [crm voor huisartsen](/crm) houdt als datalaag bij wie wanneer waarover contact had, zodat niets tussen wal en schip valt.
+
+## Hoe de 3 lagen samenwerken
+
+Terug naar die maandagochtend. In een praktijk waar de lagen op elkaar aansluiten, ziet die er anders uit. Voorbeeld: een patiënt vult om 7.30 uur in het portaal een vragenlijst in over zijn keelpijn (laag 2). Om 8.10 uur belt hij toch, alle 3 lijnen zijn bezet en de AI-telefonist neemt op (laag 3). Die noteert de vraag en zet een terugbelverzoek klaar, met de antwoorden uit de vragenlijst erbij. De assistente belt om 8.25 uur terug, ziet alles in 1 scherm en plant direct een afspraak in het HIS (laag 1).
+
+### Rekenvoorbeeld: de piek van 8.00 tot 10.00 uur
+
+Stel dat er op maandag tussen 8.00 en 10.00 uur 120 telefoontjes binnenkomen en 3 assistentes elk 1 lijn hebben. Bij gesprekken van gemiddeld 3 minuten voeren zij in die 2 uur samen hooguit 120 gesprekken, zonder een minuut ertussen. Komen er 30 van die 120 binnen voor een herhaalrecept, een afspraak verzetten of een praktische vraag, en worden die door de AI-telefonist aangenomen en klaargezet, dan houden de assistentes ruimte voor de 90 gesprekken waar een mens voor nodig is.
+
+Geen van de lagen doet in zijn eentje het werk. Het HIS zonder ontlastingslaag laat de telefoondruk staan. Een AI-telefonist zonder koppeling levert losse aantekeningen op. Triagevoorbereiding zonder terugschrijven is dubbel werk.
+
+## 6 vragen die je elke leverancier stelt
+
+Voor elke laag geldt: je werkt met patiëntgegevens. Stel elke leverancier deze 6 vragen voordat je tekent.
+
+| Vraag | Waarom |
 |---|---|
-| Staat de telefoon vaak roodgloeiend en is de assistente overbelast? | Begin bij laag 3 (AI-telefonist), daar zit je snelste winst |
-| Kost de uitvraag en het inschatten van urgentie te veel tijd? | Kijk naar laag 2 (digitale triage) |
-| Draaien je tools los van elkaar en typ je dingen dubbel over? | Het probleem zit in de koppeling, niet in meer tools |
-| Overweeg je sowieso een nieuw of ander HIS? | Kies op koppelbaarheid, niet alleen op prijs |
-| Werk je met patiëntgegevens in de nieuwe tool? | Eis een AVG-proof opzet met verwerkersovereenkomst |
+| Voldoe je aan NEN 7510? | Norm voor de zorg |
+| Verwerkersovereenkomst? | Jij blijft verantwoordelijk |
+| Waar staan de gegevens? | Land en partij |
+| Hoe koppelt het met ons HIS? | Geen overtypwerk |
+| Wat gaat mee bij opzeggen? | Je data gaat mee |
+| Meldt de AI zich als AI? | Verplicht sinds augustus 2026 |
 
-De meeste praktijken die ons benaderen hebben hun HIS allang staan en lopen vast op laag 3: de telefoon. Daar is de winst het snelst zichtbaar en het makkelijkst te meten in gemiste oproepen en wachttijd.
+NEN 7510 is de norm voor informatiebeveiliging in de zorg. Zorginstellingen moeten volgens NEN wettelijk aantoonbaar aan NEN 7510 voldoen: de Wabvpz verwijst via het Besluit elektronische gegevensverwerking door zorgaanbieders naar deze norm. Sinds 16 december 2024 is NEN 7510:2024 de actuele versie. Certificering is volgens NEN niet verplicht, aantonen dat je volgens de norm werkt wel. Vraag een leverancier dus hoe hij dat aantoont, met een certificaat of op een andere manier, en leg de afspraken over patiëntgegevens vast in een verwerkersovereenkomst.
+
+## Zo kies je waar je begint
+
+Voordat je iets aanschaft, loop deze 5 vragen langs. Ze bepalen welke laag nu de meeste ruimte geeft.
+
+1. **Staat de telefoon elke ochtend roodgloeiend?** Begin bij laag 3, de AI-telefonist voor de piek.
+2. **Kost het uitvragen de assistente te veel tijd per gesprek?** Kijk naar triagevoorbereiding in laag 2.
+3. **Typ je gegevens over van het ene systeem naar het andere?** Het probleem zit in de koppeling, niet in te weinig tools.
+4. **Overweeg je een ander HIS?** Kies op koppelbaarheid en contractduur, niet alleen op prijs.
+5. **Werkt de nieuwe tool met patiëntgegevens?** Stel de 6 vragen hierboven voordat je tekent.
+
+Staat je HIS al jaren en loop je vast op de telefoon, dan is laag 3 de logische start. Daar zie je het effect het eerst, in het aantal bellers in de wacht en het aantal terugbelverzoeken aan het eind van de ochtend.
 
 ## Wat het kost en oplevert
 
-De eerlijke kosten van praktijksoftware zijn niet alleen de licentie, maar ook de tijd die het je assistente kost of bespaart. Een AI-laag die de maandagochtendpiek opvangt, verdient zich vaak terug in minder overuren en minder patiënten die afhaken op onbereikbaarheid. Wat een AI-oplossing concreet kost voor een praktijk van jouw omvang, staat op onze pagina met [de tarieven van HuisartsenAI](/tarieven). Reken niet alleen de prijs, maar zet die af tegen de uren die nu aan de telefoon en de administratie weglekken.
-
-<p class="lees-ook"><strong>Lees ook:</strong> <a href="/blog/huisartsenpraktijk-automatiseren">Huisartsenpraktijk automatiseren: waar je begint en wat het oplevert</a> →</p>
+De kosten van praktijksoftware zijn niet alleen de licentie, maar ook de tijd die het je assistentes kost of oplevert. Tel vooraf 2 weken lang hoeveel telefoontjes er per ochtend binnenkomen en waarover ze gaan. Dan zie je welk deel een AI-laag kan aannemen en welk deel bij je team blijft. Welke pakketten er zijn en wat erin zit, staat op onze pagina met [de tarieven van HuisartsenAI](/tarieven).
 
 ## Veelgestelde vragen
 
-**Vervangt AI-software mijn HIS?**
-Nee. De AI-laag komt bovenop je HIS en koppelt eraan. Je HIS blijft het medisch dossier en de administratie; de AI-laag vangt de telefoon, de herhaalrecepten en de veelgestelde vragen op.
+### Vervangt AI-software mijn HIS?
 
-**Neemt digitale triage de medische beslissing over?**
-Nee. Triage-tools structureren de instroom en de uitvraag, maar de arts en de assistente blijven eindverantwoordelijk voor de beoordeling.
+Nee. De AI-laag komt bovenop je HIS. Je HIS blijft het medisch dossier en de administratie; de AI-laag vangt de telefoon, de praktische vragen en de opvolging op.
 
-**Wat levert de meeste winst op als ik met één laag begin?**
-Voor de meeste praktijken is dat de AI-telefonist (laag 3). De telefoondruk is de zichtbaarste pijn, en de winst is direct meetbaar in opgevangen oproepen en kortere wachttijd.
+### Neemt digitale triage de medische beslissing over?
 
-**Is AI-software voor de praktijk AVG-proof?**
-Dat moet je eisen. Werk alleen met partijen die een verwerkersovereenkomst tekenen, data binnen de EU verwerken en helder zijn over waar patiëntgegevens staan.
+Nee. Daarom spreekt het NHG sinds september 2026 van digitale triagevoorbereiding. De software zet de antwoorden van de patiënt klaar; de assistente en de huisarts beoordelen ze.
 
-## Van los speelgoed naar één systeem
+### Moet een AI-telefonist zeggen dat hij een AI is?
 
-De grootste winst zit niet in nog een tool, maar in drie lagen die op elkaar aansluiten. Vraag een [gratis AI-scan voor huisartsen](/gratis-scan) aan en je krijgt een concreet beeld van je telefoondruk, je bereikbaarheid en de eerste stap die het meeste oplevert. Jij helpt patiënten, wij regelen de bereikbaarheid.
+Ja. Sinds 2 augustus 2026 hoort een beller uiterlijk bij de start van het gesprek dat hij met een AI-systeem praat. Zet het in de eerste zin van de begroeting.
+
+### Wat geeft de meeste ruimte als ik met 1 laag begin?
+
+Loopt je praktijk vooral vast op de telefoon, dan is dat de AI-telefonist in laag 3. Het effect meet je direct in het aantal bellers in de wacht.
+
+### Moet mijn softwareleverancier NEN 7510-gecertificeerd zijn?
+
+Nee, een certificaat is volgens NEN niet verplicht. Wel moet je praktijk kunnen aantonen dat ze volgens NEN 7510 werkt, en volgens NEN geldt de norm ook voor een leverancier die gezondheidsgegevens verwerkt. Vraag een leverancier hoe hij dat aantoont en leg de afspraken vast in een verwerkersovereenkomst.
+
+## Van losse tools naar 1 systeem
+
+De meeste winst zit niet in nog een tool, maar in 3 lagen die op elkaar aansluiten. Vraag een [gratis ai scan voor huisartsen](/gratis-scan) aan en je krijgt een beeld van je telefoondruk, je bereikbaarheid en de eerste stap die je praktijk het meest ontlast.
+
+Jij helpt patiënten, wij regelen de bereikbaarheid.
