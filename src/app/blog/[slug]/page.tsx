@@ -8,7 +8,7 @@ import { getAuthorBySlug } from '@/data/authors';
 import { siteDetails } from '@/data/siteDetails';
 import Container from '@/components/Container';
 import BlogContent from '@/components/BlogContent';
-import ArticleRelated, { readAlso, withReadAlso } from '@/components/ArticleRelated';
+import ArticleRelated, { prepareArticleEnding } from '@/components/ArticleRelated';
 import { scrollableWide } from '@/utils/articleHtml';
 import { postLastmod } from '@/utils/lastmod';
 import BlogScanCta from '@/components/BlogScanCta';
@@ -61,8 +61,7 @@ const BlogPostPage = async ({ params }: { params: Promise<{ slug: string }> }) =
 
     const articleHtml = scrollableWide(await getPostHtml(slug));
     const allPosts = getAllPosts();
-    const alsoRead = readAlso(post, allPosts, articleHtml);
-    const contentHtml = withReadAlso(articleHtml, alsoRead);
+    const { contentHtml, recommendation } = prepareArticleEnding(post, allPosts, articleHtml, SITE_URL);
     // The scan card sits before the article's second section, so a reader meets it in the first third.
     const firstH2 = contentHtml.indexOf('<h2');
     const secondH2 = firstH2 === -1 ? -1 : contentHtml.indexOf('<h2', firstH2 + 3);
@@ -188,7 +187,7 @@ const BlogPostPage = async ({ params }: { params: Promise<{ slug: string }> }) =
                         </div>
                     )}
 
-                    <ArticleRelated current={post} posts={allPosts} skip={alsoRead ? [alsoRead.slug] : []} />
+                    <ArticleRelated current={post} posts={allPosts} recommendation={recommendation} />
                 </div>
             </Container>
         </div>
