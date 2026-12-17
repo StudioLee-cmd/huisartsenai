@@ -1,81 +1,124 @@
 ---
 title: "E-consult inrichten in je huisartsenpraktijk"
 slug: e-consult-inrichten-huisartsenpraktijk
-excerpt: "Een e-consult werkt alleen met een strakke workflow. Zo richt je het AVG-veilig in en houd je de doorzet naar de assistente behapbaar."
 date: "2026-07-17"
-authorSlug: "tim-van-der-lee"
+excerpt: "Richt het e-consult in je huisartsenpraktijk in met een vaste werkvoorraad, een vervanger, duidelijke contactroutes en een testbericht."
 image: "/images/blog/e-consult-inrichten-huisartsenpraktijk.jpg"
-tags: ["E-consult", "AVG"]
+authorSlug: "tim-van-der-lee"
+tags: ["E-consult", "HIS"]
 cluster: "automatisering"
+updated: "2026-12-18"
 ---
-Een e-consult belooft rust: patiënten stellen hun vraag digitaal, en jullie beantwoorden die op een rustig moment in plaats van tussen twee telefoontjes door. Maar zonder een doordachte workflow gebeurt er iets anders. De druk verplaatst zich van de telefoonlijn naar de inbox, en op een drukke maandag staat er een stapel onbeantwoorde e-consulten die net zo hard aan de assistente trekt als de rinkelende telefoon dat deed. Het e-consult zelf is niet het probleem; de manier waarop je het inricht bepaalt of het rust brengt of alleen verplaatst.
 
-In dit artikel lees je hoe je een e-consult opzet dat werkt: een heldere doorzet naar de juiste persoon, een inrichting die voldoet aan de AVG, en een structuur die voorkomt dat de inbox de nieuwe wachtrij wordt. Het draait minder om welke tool je gebruikt en meer om de [workflow automatisering voor huisartsen](/automatisering) eromheen.
+Een e-consult inrichten in je huisartsenpraktijk begint met de werkvoorraad. Spreek af wie vragen leest, wie beslist welke contactvorm past en hoe het team openstaande vragen overdraagt. Zet de reactietermijn die je team kan waarmaken bij de ingang van het portaal en in de ontvangstbevestiging. Neem de contactroutes ook op in je praktijkwebsite, zodat de patiënt dezelfde informatie ziet vóór de inlog.
 
 ## In het kort
 
-- Een e-consult is een asynchroon tekstcontact voor niet-spoedeisende, niet-complexe vragen, geen vervanging voor triage of spoedzorg.
-- De tool is meestal je HIS of patiëntenportaal; het verschil tussen chaos en rust zit in de workflow eromheen, niet in de software.
-- Regel de doorzet: wie leest het e-consult, wie beantwoordt het, en binnen welke termijn? Zonder afspraken hierover loopt de inbox vol.
-- Medische gegevens zijn bijzondere persoonsgegevens; een e-consult hoort in een beveiligde omgeving, niet in gewone e-mail of WhatsApp.
-- Met triage vooraf en standaardantwoorden voor terugkerende vragen houd je het volume behapbaar.
+1. Gebruik het e-consult voor een niet-urgente vraag die schriftelijk kan worden behandeld.
+2. Leg de taakverdeling tussen assistent, huisarts en vervanger vast.
+3. Maak duidelijk hoe patiënten de praktijk en huisartsenpost bereiken bij spoed, en dat ze bij levensgevaar 112 bellen.
+4. Houd antwoorden en vervolgafspraken in het dossier bij.
+5. Oefen de route met een testdossier, inclusief een dag waarop de vaste lezer afwezig is.
 
 ## Wat een e-consult is en wat het niet is
 
-Een e-consult is de mogelijkheid voor een patiënt om digitaal, met tekst en eventueel een foto, een zorgvraag te stellen die de praktijk op een later moment beantwoordt. Het is bedoeld voor niet-spoedeisende, relatief eenvoudige vragen: een vervolgvraag op een eerder consult, een controle-uitslag, een verzoek dat geen lichamelijk onderzoek vraagt. Het Nederlands Huisartsen Genootschap heeft hier een uitgebreid <a href="https://www.nhg.org/wp-content/uploads/2023/03/Handboek_econsult_klein.pdf" target="_blank" rel="noopener">Handboek e-consult</a> voor, dat een goed vertrekpunt is voordat je iets inricht.
+Een e-consult is schriftelijk digitaal contact tussen patiënt en zorgverlener. Het Nederlands Huisartsen Genootschap beschrijft het op zijn [pagina over het digitaal consult in de huisartsenpraktijk](https://www.nhg.org/praktijkvoering/digitale-zorg/digitaal-consult-in-de-huisartsenpraktijk/) als een mogelijkheid voor eenvoudige, niet-urgente vragen waarvoor geen lichamelijk onderzoek nodig is.
 
-Belangrijker is misschien wat een e-consult níet is. Het is geen spoedkanaal: een patiënt met acute klachten hoort te bellen, en dat moet glashelder op je website en in het portaal staan. Het is ook geen triage-instrument op zichzelf: het bepaalt niet of een vraag urgent is, het levert alleen de vraag aan. En het is geen vrijbrief voor onbeperkt heen-en-weer typen; een e-consult dat na twee berichten nog niet duidelijk is, hoort een belafspraak of consult te worden. Die grenzen vooraf vastleggen scheelt later veel gedoe.
+Zet op de startpagina van het portaal hoe de patiënt bij spoed belt: het spoednummer van de praktijk tijdens openingstijden, de huisartsenpost daarbuiten en 112 bij levensgevaar. Bij twijfel over de geschiktheid van een schriftelijk vervolg bepaalt de zorgverlener welke contactvorm past. Laat het team de keuze en de vervolgactie vastleggen bij het bericht.
 
 ## Waarom de workflow belangrijker is dan de tool
 
-De meeste praktijken hebben de techniek al in huis. Het e-consult zit ingebouwd in je HIS of in het patiëntenportaal dat daaraan hangt; je hoeft er zelden iets nieuws voor aan te schaffen. Precies daarom is de tool niet waar het misgaat. Het gaat mis in de afspraken eromheen: wie is verantwoordelijk, wat gebeurt er als diegene vrij is, en hoe weet een patiënt wanneer hij antwoord kan verwachten?
+Een nieuw portaal of een extra tool beslist niet wie een bericht leest, wie het overneemt en wanneer de patiënt antwoord krijgt. Dat doen de afspraken in je team, en een tool kan alleen ondersteunen wat al is afgesproken. Daarom komt bij [workflow automatisering voor huisartsen](/automatisering) eerst de vraag wie wat doet, en pas daarna de tool. Controleer welke werkbak je HIS of portaal al heeft. Open die met de assistent en de huisarts en laat beiden een testbericht zoeken. Kunnen ze zien wie het heeft gelezen, of het is toegewezen en wanneer iemand antwoord verwacht? Die drie velden helpen dubbel werk en gemiste berichten voorkomen.
 
-![Praktijkassistente aan een receptiewerkplek beoordeelt een binnengekomen e-consult op het scherm](/images/blog/e-consult-inrichten-huisartsenpraktijk-2.jpg)
-
-Zie het als een lopende band die je zelf ontwerpt. Aan de ene kant komt de vraag binnen, aan de andere kant gaat een antwoord eruit, en daartussen zitten een paar vaste stappen die altijd hetzelfde verlopen. Zolang die stappen in iemands hoofd zitten in plaats van in een afspraak, valt de band stil zodra die persoon er niet is. Leg je de route vast, dan wordt het e-consult voorspelbaar, voor de patiënt én voor het team. Voor de vragen die telkens terugkeren kun je die route zelfs grotendeels automatiseren, zodat een standaardvraag niet elke keer opnieuw handwerk is.
+Een ontvangstbevestiging vertelt de patiënt wanneer een reactie te verwachten is. Kies die termijn op basis van de bezetting van je eigen praktijk. Gebruik in de bevestiging dezelfde tekst als op je website. Stuur de ontvangstbevestiging via de ingerichte route van het portaal.
 
 ## De doorzet: hoe een e-consult bij de juiste persoon komt
 
+![De doorzet: hoe een e-consult bij de juiste persoon komt](/images/blog/e-consult-inrichten-huisartsenpraktijk-2.jpg)
+
 Dit is het hart van de inrichting. Een e-consult komt binnen, en dan moet er iets gebeuren wat een telefoontje vanzelf doet: de vraag belandt bij iemand die er iets mee kan. Bij de telefoon regelt de assistente dat live; bij een e-consult moet je die doorzet expliciet organiseren.
 
-Spreek drie dingen af. **Wie leest het als eerste?** Meestal is dat de praktijkassistente, die de vraag beoordeelt en afhandelt of doorzet naar de arts. **Wat is de afhandeltermijn?** Twee werkdagen is gangbaar, en die termijn communiceer je duidelijk aan de patiënt zodat er geen verwachting van een direct antwoord ontstaat. **Wat gebeurt er bij afwezigheid?** Een e-consult mag niet blijven liggen omdat één persoon vrij is; er hoort een vervanger of een gedeelde werkbak te zijn. Koppel het antwoord altijd terug in het dossier van de patiënt, zodat de historie compleet blijft. Een goed ingericht [crm voor huisartsen](/crm) of HIS zorgt dat de communicatie en de aantekeningen op één plek samenkomen in plaats van los in een mailbox.
+Laat de eerste lezer een binnengekomen bericht toewijzen aan de verantwoordelijke voor het vervolg. Noteer zo nodig welke contactvorm de zorgverlener kiest. Een vraag die tijdens de vakantie van de vaste huisarts binnenkomt, moet zichtbaar zijn in de werkvoorraad van de vervanger. Leg het antwoord volgens de werkafspraken van de praktijk vast in het patiëntendossier.
 
-## AVG en veiligheid: wat je echt geregeld moet hebben
+### Voorbeeld met een praktijk die op vrijdag overdraagt
 
-Een e-consult gaat over gezondheid, en gezondheidsgegevens zijn onder de AVG bijzondere persoonsgegevens met extra bescherming. Dat betekent niet dat een e-consult ingewikkeld hoeft te zijn, maar wel dat een paar punten niet onderhandelbaar zijn. Behandel de onderstaande lijst als een startpunt en toets de invulling met je eigen leverancier en, waar nodig, je functionaris gegevensbescherming. Dit is geen juridisch advies, maar een overzicht van waar je op moet letten.
+Voorbeeld. Een praktijk reserveert 2 leesmomenten op werkdagen, om 11.30 en 15.30 uur. Op vrijdag brengt de assistent om 15.30 uur 3 openstaande berichten over naar de dienstdoende huisarts. Voor elk bericht vermeldt zij de verantwoordelijke, de volgende actie en het uiterste antwoordmoment. De huisarts bevestigt de overdracht op dezelfde werkvoorraad. De tijden en aantallen zijn een voorbeeldrooster. Kies de werkelijke momenten met het team.
 
-- **Beveiligd kanaal.** Medisch-inhoudelijke communicatie hoort in een beveiligde omgeving (je patiëntenportaal) en niet in gewone e-mail of een WhatsApp-berichtje. Die laatste zijn niet passend beveiligd voor bijzondere persoonsgegevens.
-- **Veilige toegang.** Patiënten identificeren zich bij het portaal, in de praktijk vaak via DigiD, zodat je zeker weet dat de vraag van de juiste persoon komt en het antwoord bij de juiste persoon terechtkomt.
-- **Informatiebeveiliging.** In de zorg is NEN 7510 de norm voor informatiebeveiliging; controleer of je leverancier daaraan voldoet en leg de afspraken vast in een verwerkersovereenkomst.
-- **Dossier en bewaren.** Een e-consult is onderdeel van het medisch dossier en valt onder de bewaarplicht van de Wgbo. Zorg dat de communicatie automatisch in het dossier landt en niet los blijft zweven.
+## AVG en toegang: wat je met de leverancier naloopt
 
-Deze punten klinken zwaar, maar in de praktijk zitten ze grotendeels al goed als je het e-consult via een gecertificeerd patiëntenportaal aanbiedt. De keuze van dat portaal is dan ook geen bijzaak; welke afwegingen daarbij spelen, lees je in ons artikel over [het kiezen van een patiëntenportaal](/blog/patientenportaal-kiezen-huisartsenpraktijk).
+Medische vragen en antwoorden horen in het beveiligde portaal, niet in gewone e-mail of WhatsApp. Loop de inrichting na met degene binnen de praktijk die verantwoordelijk is voor informatiebeveiliging. Leg de afspraken over toegang, patiëntinformatie en dossierregistratie vast.
+
+1. Controleer of de patiënt via het ingerichte portaal bij de berichten komt.
+2. Controleer hoe assistenten en huisartsen met hun eigen rol toegang krijgen tot de werkvoorraad.
+3. Laat de leverancier zien waar de vraag en het antwoord in het dossier terug te vinden zijn.
+4. Gebruik oefengegevens om het ontvangstbericht, de overdracht en het sluiten van een bericht te controleren.
+5. Vraag de portaalleverancier om de verwerkersovereenkomst en laat de leverancier uitleggen hoe zijn organisatie aantoont dat ze werkt volgens NEN 7510, de norm voor informatiebeveiliging in de zorg.
+
+Bekijk bij de [keuze van een patiëntenportaal](/blog/patientenportaal-kiezen-huisartsenpraktijk) ook wat je praktijk nodig heeft voor de gewone werkoverdracht. Vraag wie helpt als berichten na een storing wel in het portaal staan, maar nog niet in de werkvoorraad.
 
 ## Zo voorkom je dat de inbox de nieuwe wachtrij wordt
 
-De grootste valkuil van een e-consult is dat het de telefoondruk niet vermindert maar dupliceert: de telefoon rinkelt nog steeds én er staat een inbox vol. Dat gebeurt als elke vraag ongefilterd binnenkomt en handmatig moet worden uitgezocht.
+Sorteer eerst op de volgende actie. Een toegewezen vraag wacht op de beoordeling van de verantwoordelijke. Een bericht waarvoor een vervolgcontact is afgesproken blijft zichtbaar totdat iemand de afspraak heeft geregeld. Zorg dat een afgesloten bericht in het dossier terug te vinden is, zodat een collega bij een telefoontje het laatste antwoord kan vinden.
 
-Twee dingen houden het volume behapbaar. Zet aan de voorkant een filter: een [ai chatbot voor huisartsen](/chatbot) op je website kan de vraag structureren en de patiënt meteen naar het juiste kanaal leiden: een spoedvraag naar de telefoon, een receptherhaling naar het herhaalrecept-formulier, en alleen wat overblijft naar het e-consult. Zo komt er geen ruis in je inbox. En bepaal vooraf welke vraag überhaupt een e-consult mag worden: door lichte [digitale triage vóór de aanvraag](/blog/digitale-triage-huisarts-4-modellen-2026) stuur je het volume aan de bron in plaats van achteraf te sorteren. Voor de vragen die overblijven en telkens terugkeren, werk je met standaardantwoorden die de assistente met één handeling personaliseert, dat scheelt de meeste typtijd.
+### Kijk welke vragen dubbel binnenkomen
+
+Bekijk aan het einde van een proefweek of dezelfde vraag via het portaal en aan de telefoon kwam. Controleer dan bij de ontvangstbevestiging of de reactietermijn duidelijk genoeg was. Komen afspraakvragen of herhaalverzoeken onbedoeld in de werkbak, maak op de website de route naar de daarvoor bestemde ingang beter zichtbaar. Een [chatbot voor huisartsen](/chatbot) kan een bezoeker met een praktische vraag naar die ingang wijzen; een medische vraag gaat naar het e-consult of de assistente. Laat de zorgverlener bij medische vragen de contactvorm bepalen.
 
 ## Stap voor stap: e-consult opzetten in 6 stappen
 
 1. **Bepaal de scope.** Welke vragen mogen via het e-consult, en welke expliciet niet (spoed, complexe klachten)? Schrijf het op.
-2. **Kies of controleer je kanaal.** Bied het e-consult aan via een beveiligd patiëntenportaal dat aan NEN 7510 voldoet, met veilige inlog.
+2. **Kies of controleer je kanaal.** Controleer je beveiligde patiëntenportaal en laat een collega de inlog en de werkbak met oefengegevens doorlopen.
 3. **Leg de doorzet vast.** Wie leest, wie beantwoordt, binnen welke termijn, en wat gebeurt er bij afwezigheid.
-4. **Regel de AVG-basis.** Verwerkersovereenkomst, dossieropslag, bewaartermijn en heldere informatie aan de patiënt over wat het e-consult wel en niet is.
-5. **Zet een filter aan de voorkant.** Structureer de binnenkomende vraag met triage of een chatbot, zodat alleen passende vragen het e-consult bereiken.
+4. **Regel de AVG-basis.** Controleer of er een verwerkersovereenkomst met de portaalleverancier is en loop de afspraken voor gegevensverwerking, dossieropslag en berichttoegang na met de verantwoordelijke in de praktijk.
+5. **Zet de contactroutes bij elkaar.** Zet het e-consult, afspraakverzoeken en spoedcontact op herkenbare plekken.
 6. **Evalueer na een maand.** Hoeveel e-consulten, welke soorten, hoeveel werden alsnog een belafspraak? Stel de scope en de standaardantwoorden bij.
 
-## Wat het oplevert
+## Maak overdracht zichtbaar in het HIS
 
-Goed ingericht verschuift een e-consult het contact van het drukste moment van de dag naar een rustig moment, en het vangt vragen af die anders de telefoon hadden belast. Dat geeft de assistente lucht op de ochtendpiek en de patiënt een laagdrempelig kanaal zonder in de wacht te staan. De winst zit niet in één groot getal maar in veel kleine: een paar telefoontjes minder per dag, een assistente die niet meer wordt onderbroken, en een patiënt die zich gehoord voelt. Wil je weten wat automatisering rond het e-consult je concreet aan tijd oplevert, dan geven onze [tarieven](/tarieven) je een beeld van de investering ertegenover.
+### Leg de status bij het bericht
 
-Zo ligt het risico bij ons, niet bij jou.
+Laat degene die de vraag opent de status in de werkvoorraad aanpassen. Een vraag die bij de huisarts ligt, krijgt de naam van de verantwoordelijke. Als de volgende actie een belafspraak is, noteert de praktijk wie belt en wanneer. Als iemand later invalt, hoeft die geen apart bestand of lijstje te zoeken om te zien wat al is toegezegd.
 
-<div class="container"><div class="row justify-content-center"><div class="col-lg-10 col-xl-8 mx-auto"><p class="lees-ook my-5 px-4 py-3 rounded-3 fs-6 text-dark" style="background-color: rgba(193, 255, 114, 0.18);"><strong class="text-dark">Lees ook:</strong> <a href="/blog/klantbehoud-huisarts-patientrelatie" class="text-dark fw-semibold">Patientbehoud in de huisartsenpraktijk: een sterke relatie van eerste consult tot nazorg</a> →</p></div></div></div>
+Bekijk met de leverancier hoe een nieuw antwoord bij een bestaande vraag wordt getoond. Laat een collega in het testdossier zien hoe die van het bericht naar het dossier en terug gaat. Noteer de stappen in de werkinstructie met de namen van de velden zoals ze in jullie HIS staan. Controleer bij een wijziging in het portaal of zowel assistenten als huisartsen de werkvoorraad via hun gebruikelijke ingang kunnen vinden.
 
-## Conclusie
+## Informeer patiënten als de bezetting verandert
 
-Een e-consult is geen knop die je aanzet, maar een proces dat je inricht. De techniek staat er meestal al; het verschil tussen rust en een tweede wachtrij zit in de doorzet, de AVG-basis en een filter dat voorkomt dat alles ongefilterd binnenkomt. Regel die drie dingen goed, en het e-consult doet wat het belooft: minder telefoondruk en meer tijd voor de zorg die er echt toe doet.
+### Pas de ontvangstbevestiging vóór het weekend aan
 
-Wil je weten waar in jouw praktijk de meeste tijd weglekt en wat je als eerste kunt automatiseren? Doe de [gratis AI-scan voor huisartsen](/gratis-scan). Vrijblijvend, en met een concreet beeld van je grootste tijdwinst.
+Vóór een weekend of feestdag controleert de assistent welke tekst een patiënt bij het verzenden ziet. Noem de eerstvolgende werkdag waarop de werkvoorraad wordt gelezen. Houd het contact voor spoedeisende zaken zichtbaar en controleer ook welke tekst op de praktijkwebsite staat. Zo krijgt iemand die via twee ingangen kijkt dezelfde praktische informatie over de bereikbaarheid.
+
+Laat een collega lezen wat de bevestiging betekent voor een bericht dat op vrijdag na de laatste leesronde wordt verstuurd. Ziet die wanneer het bericht gelezen kan worden? Ziet die ook welke afspraak geldt als een reactie uitblijft? Loop na het weekend de berichten af waarvan de antwoordtermijn het eerst verstrijkt. Pas de tekst aan als patiënten door de gekozen formulering een antwoord op een andere dag verwachtten.
+
+## Test ook een foutmelding en een dubbel bericht
+
+### Voorbeeld met een testpatiënt en drie berichten
+
+Voorbeeld. Maak 3 berichten in een testdossier. Het eerste bericht behandel je als een schriftelijke vervolgvraag. Het tweede laat je in de werkvoorraad lopen terwijl de verantwoordelijke afwezig is. Bij het derde meldt de assistent dat de vraag ook per telefoon binnenkwam. Laat de huisarts per bericht zeggen waar de vorige actie staat en wie de volgende actie uitvoert.
+
+| Bericht | Proef | Controle |
+| --- | --- | --- |
+| 1 | Antwoord sturen | Dossier bijgewerkt |
+| 2 | Vervanging | Tweede lezer ziet het |
+| 3 | Dubbele vraag | Eén vervolgactie |
+
+Open het scherm na elke handeling ook met het andere teamprofiel. Controleer of de gewijzigde verantwoordelijkheid zichtbaar is, en of de reactie alleen vanuit het juiste dossier wordt verstuurd. In het [overzicht van praktijksoftware](/blog/software-huisartsenpraktijk-his-triage-ai-overzicht) staan de verschillende onderdelen van de digitale werkvoorraad naast elkaar. Gebruik die indeling om uit te zoeken of je een vraag bij de portaalbeheerder of juist bij de HIS-leverancier moet neerleggen.
+
+### Spreek af wat het team doet bij een storing
+
+Vraag de leverancier hoe onderbroken berichten worden hersteld. Spreek met het team af waar patiënten bij een storing lezen hoe ze de praktijk bereiken. Controleer eerst of het bericht al is verzonden of geregistreerd voordat iemand het opnieuw verstuurt. Laat na herstel één collega de werkvoorraad vergelijken met de berichtenlijst van het portaal.
+
+Neem in de werkinstructie op wie bij herstel de tijdelijke mededeling op de website verwijdert. Laat diegene daarna zelf de route openen zoals een patiënt die ziet. Noteer na de oefening welke handeling het eerst misging. Maak daar een concrete opdracht van, bijvoorbeeld een tweede lezer toevoegen of een verouderde reactietekst aanpassen. Oefen de aangepaste stap met hetzelfde testbericht, zodat de praktijk verschil kan zien.
+
+## Veelgestelde vragen over e-consulten
+
+### Hoe kies je een reactietermijn?
+
+Kijk wie op elke werkdag de werkvoorraad bekijkt, ook tijdens vakanties. Publiceer de termijn die die bezetting kan waarmaken. Oefen een dag zonder de vaste huisarts en controleer wie een open bericht krijgt.
+
+### Wie zet een e-consult om in een andere afspraak?
+
+De zorgverlener bepaalt welk contact past. Spreek met het team af wie de vervolgstap plant, wie die aan de patiënt doorgeeft en waar de afspraak terug te vinden is. Neem onduidelijkheden mee in de eerstvolgende werkbespreking.
+
+## Aan de slag met een testbericht
+
+Stuur via een oefendossier één vraag door en laat een collega de werkvoorraad overnemen alsof de oorspronkelijke behandelaar al naar huis is. Controleer waar de vraag verscheen, of de collega wist wat er moest gebeuren en welk bericht de patiënt zou zien. Pas de werkafspraken aan als iemand het dossier alleen met mondelinge uitleg kon vinden. De spoedroute en de ingang van het e-consult staan ook op je praktijkwebsite, dus die site moet gevonden worden. Wil je weten hoe je praktijkwebsite ervoor staat in Google en in AI-zoekmachines? Doe de [gratis AI-scan voor huisartsen](/gratis-scan).
