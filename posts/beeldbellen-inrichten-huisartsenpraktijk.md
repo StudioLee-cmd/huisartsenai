@@ -7,6 +7,7 @@ image: "/images/blog/beeldbellen-inrichten-huisartsenpraktijk.jpg"
 authorSlug: "tim-van-der-lee"
 tags: ["E-Health", "Planning"]
 cluster: "automatisering"
+updated: "2026-12-21"
 ---
 
 ## In het kort
@@ -60,6 +61,8 @@ Stel bij de keuze voor een platform dezelfde vragen als bij elke software die me
 4. Werkt de link op een telefoon zonder app?
 5. Kan de link vanuit je agenda of je berichtenflow worden verstuurd?
 
+Controleer ook de telefonische terugvaloptie bij het [kiezen van VoIP-telefonie voor je praktijk](/blog/voip-telefonie-huisartsenpraktijk-kiezen).
+
 ### De spreekkamer zelf
 
 Een beeldconsult vraagt om een rustige plek. Zet de camera op ooghoogte, zorg voor licht van voren en niet van achteren, en houd de achtergrond neutraal. Zet een vaste kaart op het bureau met het telefoonnummer van de patiënt erbij, zodat je bij problemen meteen kunt bellen.
@@ -106,6 +109,8 @@ De assistente is de spil. Zij biedt beeldbellen aan, plant het in en helpt de pa
 - **Een vaste zin** om het aan te bieden, bijvoorbeeld: ‘De dokter kan je ook via beeld spreken, dan hoef je niet te komen. Lukt dat met je telefoon?’
 - **Een korte checklist** voor de patiënt: smartphone of laptop, rustige plek, het bericht met de link openen 15 minuten vooraf.
 - **Een plan voor twijfelaars:** wie geen goede verbinding heeft of het spannend vindt, krijgt gewoon een afspraak in de praktijk of een telefonisch consult.
+
+Neem de afspraken over beeldconsulten ook op in je [draaiboek voor het inwerken van een waarnemer](/blog/waarnemer-huisarts-inwerken-draaiboek).
 
 Voorbeeld: stel dat de assistente op een ochtend 6 vervolgafspraken plant en er 2 als beeldconsult aanbiedt. Dan scheelt dat 2 plekken in de wachtkamer zonder dat er iets aan het spreekuur verandert.
 

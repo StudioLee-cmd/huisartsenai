@@ -7,6 +7,7 @@ image: "/images/blog/praktijkmanager-huisartsenpraktijk-taken-weekritme.jpg"
 authorSlug: "tim-van-der-lee"
 tags: ["Praktijkmanager", "Planning"]
 cluster: "automatisering"
+updated: "2026-12-21"
 ---
 
 Maandag, half acht. De praktijkmanager van een groepspraktijk met vier huisartsen staat al voor het rooster. Twee assistentes hebben zich ziek gemeld, het spreekuur van de POH-S om negen uur moet naar een andere kamer en de telefooncentrale gaf in het weekend drie storingsmeldingen. Om tien uur volgt het overleg met de zorggroep, om twee uur een sollicitatiegesprek. Tussendoor komen er elf mails binnen: vier over declaraties, twee over een kapotte vaccinkoelkast, één van de praktijkhouder die de kwartaalcijfers wil zien.
@@ -29,6 +30,8 @@ De zoekvraag "wat doet een praktijkmanager huisarts" krijgt vaak een vacaturetek
 
 Het rooster is de grootste tijdvreter. Denk aan 8 tot 15 medewerkers met elk een eigen contract, vakantiewensen en scholingsdagen. De praktijkmanager maakt het rooster 4 tot 6 weken vooruit, vangt ziekte op, voert de jaargesprekken en regelt de werving. Bij een team van 12 mensen zijn dat 12 jaargesprekken van een uur, plus voorbereiding.
 
+Werk ook de [inwerkroute voor een waarnemer](/blog/waarnemer-huisarts-inwerken-draaiboek) uit, zodat een vervanger de afspraken van de praktijk snel terugvindt.
+
 ### Bedrijfsvoering en financiën
 
 Declaraties controleren, de maandcijfers lezen, inkoop doen en de begroting bewaken. De praktijkmanager hoeft geen boekhouder te zijn, maar moet wel elke maand kunnen zeggen of de praktijk op koers ligt. Een vast moment van 2 uur per maand met de cijfers is genoeg om afwijkingen op tijd te zien.
@@ -41,9 +44,13 @@ Protocollen bijhouden, incidentmeldingen verwerken en de accreditatie voorbereid
 
 Het HIS, de telefonie, het patiëntenportaal, de website en vaak ook een CRM voor de niet-medische communicatie. De praktijkmanager is het aanspreekpunt voor leveranciers en de eerste die merkt dat een koppeling stilvalt. Met een [crm voor huisartsen](/crm) staan contactmomenten, voorkeuren voor kanalen en opvolging op één plek, los van het medisch dossier.
 
+Een concrete inrichtingstaak is [beeldbellen in de huisartsenpraktijk regelen](/blog/beeldbellen-inrichten-huisartsenpraktijk), van het afspraaktype tot de test met het team.
+
 ### Bereikbaarheid en patiëntstromen
 
 Hoe snel neemt de praktijk op, hoeveel terugbelverzoeken blijven liggen, hoe vol zit de agenda op maandag? Bereikbaarheid is bij uitstek een KPI van de praktijkmanager, omdat ze raakt aan rooster, systemen en werkdruk tegelijk.
+
+Bij een nieuwe telefooncentrale helpt de gids over [VoIP-telefonie kiezen voor je huisartsenpraktijk](/blog/voip-telefonie-huisartsenpraktijk-kiezen) om de functies vooraf langs te lopen.
 
 ### Samenwerking en contracten
 
@@ -52,6 +59,8 @@ Overleg met de zorggroep, de apotheek, de huisartsenpost en de gemeente. Daarnaa
 ## Praktijkhouder of praktijkmanager: wie beslist wat?
 
 Veel spanning in een praktijk komt niet uit de hoeveelheid werk, maar uit onduidelijkheid over wie beslist. Een eenvoudige verdeling helpt. Schrijf haar op één A4 en hang haar in de teamruimte.
+
+Die taakverdeling is ook een eerste stap in [je huisartsenpraktijk overdrachtsklaar maken](/blog/praktijkoverdracht-huisarts-overdrachtsklaar-maken).
 
 **De praktijkhouder beslist over:**
 
@@ -115,6 +124,8 @@ Neem de telefoon. Hangen er op maandagochtend tussen 8:00 en 10:00 regelmatig 40
 ## Welk werk een systeem kan overnemen
 
 Een groot deel van wat een praktijkmanager op een dag doet, is herhaling: herinneren, nabellen, doorzetten, controleren of iets gebeurd is. Juist dat werk kan een systeem dragen. Wat bij mensen hoort, zoals een jaargesprek of een lastige keuze over bezetting, blijft bij mensen.
+
+Het artikel over [postvak triëren in de huisartsenpraktijk](/blog/postvak-trieren-huisartsenpraktijk-uitslagen-post) helpt je de eigenaars van binnenkomende taken vast te leggen.
 
 **Goed te automatiseren:**
 

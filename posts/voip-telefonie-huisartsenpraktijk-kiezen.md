@@ -7,6 +7,7 @@ image: "/images/blog/voip-telefonie-huisartsenpraktijk-kiezen.jpg"
 authorSlug: "tim-van-der-lee"
 tags: ["Telefonie", "Vergelijking"]
 cluster: "voice-ai"
+updated: "2026-12-21"
 ---
 
 Het contract van je telefooncentrale loopt af, of het kastje in de meterkast doet het al twee keer per maand niet. Je moet kiezen, en ineens gaat het over SIP-trunks, hosted PBX, wachtrijen en toestellen. Voor een huisartsenpraktijk is VoIP-telefonie geen IT-detail: het is de voordeur. Via die lijn komen spoedvragen, afspraken, uitslagen en collega's binnen, en de patiënt merkt het meteen als er iets misgaat.
@@ -70,6 +71,8 @@ Een offerte vergelijk je niet op de maandprijs per toestel alleen. Leg deze punt
 | Rapportage | Wachttijd en ophangers per uur? |
 | Contract | Wat is de opzegtermijn? |
 | Support | Reactietijd bij storing? |
+
+Neem ook in je [plan voor bereikbaarheid tijdens de vakantie](/blog/vakantie-bereikbaarheid-praktijk-regelen) op wie de routering van de centrale beheert.
 
 De laatste twee rijen worden vaak vergeten. Een contract van drie jaar zonder tussentijdse opzegging maakt een volgende stap, zoals een slimme telefonist, lastiger. En een supportlijn die pas de volgende werkdag terugbelt, is voor een huisartsenpraktijk te traag.
 

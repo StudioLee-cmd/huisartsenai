@@ -7,6 +7,7 @@ image: "/images/blog/nen-7510-avg-vertrouwen-praktijkwebsite.jpg"
 authorSlug: "tim-van-der-lee"
 tags: ["AVG", "Vertrouwen"]
 cluster: "website"
+updated: "2026-12-21"
 ---
 
 Een patiënt vult op je website een formulier in voor een herhaalrecept. Hij typt zijn naam, zijn geboortedatum en de naam van zijn medicijn. Op dat moment vertrouwt hij je iets toe wat hij liever niet op straat ziet liggen. Vraagt hij zich af waar die gegevens heen gaan, dan zoekt hij op je site naar een antwoord. Vindt hij er alleen een slotje in de adresbalk en een privacyverklaring van negen pagina's, dan belt hij liever. Of hij vult het formulier in met een ongemakkelijk gevoel.
@@ -117,6 +118,8 @@ Je hoeft geen jurist te zijn om vertrouwen uit te stralen. Deze vijf signalen we
 3. **Alleen keurmerken die je kunt aantonen.** Een logo van een certificaat dat de praktijk of de leverancier niet heeft, ondermijnt juist het vertrouwen.
 4. **Een vast aanspreekpunt** voor privacyvragen, met naam of functie.
 5. **Duidelijke grenzen:** zeg wat de chatbot of het formulier niet doet, bijvoorbeeld geen medisch advies geven.
+
+Controleer daarnaast of oudere patiënten die uitleg kunnen lezen met de checklist voor [een toegankelijke praktijkwebsite](/blog/toegankelijkheid-website-ouderen-huisartsenpraktijk).
 
 Wil je ook laten zien dat je inhoudelijk werkt volgens de richtlijnen van de beroepsgroep, dan is dat een apart signaal. Ons stuk over [NHG-richtlijnen tonen op je website](/blog/nhg-richtlijnen-tonen-huisartsen-website-trust) gaat daarover.
 

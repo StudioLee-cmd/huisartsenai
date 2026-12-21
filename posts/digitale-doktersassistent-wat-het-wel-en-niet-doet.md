@@ -7,6 +7,7 @@ image: "/images/blog/digitale-doktersassistent-wat-het-wel-en-niet-doet.jpg"
 authorSlug: "tim-van-der-lee"
 tags: ["Automatisering"]
 cluster: "automatisering"
+updated: "2026-12-21"
 ---
 
 Maandagochtend, 08:02. De praktijklijn staat open, er hangen 9 bellers in de wacht en de assistente aan de balie heeft net haar 1e gesprek over een herhaalrecept afgerond. Het 2e gaat over de openingstijden met Pasen, het 3e over een adreswijziging. Pas het 4e gesprek vraagt echt haar kennis. In het overleg die middag valt de term die je de laatste tijd steeds vaker hoort: een digitale doktersassistent. Kan zo'n systeem niet een deel van dit werk overnemen?
@@ -32,6 +33,8 @@ In de praktijk bestaat wat een leverancier een digitale doktersassistent noemt b
 1. **Een stem aan de telefoon.** De AI neemt op, vraagt waarvoor iemand belt, herhaalt wat hij hoort en handelt de vaste vragen af.
 2. **Een schriftelijke kant.** Dezelfde vragen komen binnen via de website en via berichten. Daarvoor dient een [ai chatbot voor huisartsen](/chatbot), met dezelfde regels als de telefoon.
 3. **De flows eronder.** Wat er na het gesprek gebeurt: een terugbelverzoek in de juiste lijst, een bevestiging per bericht, een herinnering voor een afspraak.
+
+Ook na het maken van een afspraak kun je een vaste informatiestroom inrichten, bijvoorbeeld door [het wachtkamerscherm aan de afsprakenagenda te koppelen](/blog/wachtkamerscherm-koppelen-afsprakenagenda-huisarts).
 
 Vraag een leverancier dus altijd welke van deze 3 lagen hij levert. Een stem zonder flows eronder verplaatst het werk alleen van de telefoon naar een mailbox.
 
@@ -77,6 +80,8 @@ Wat hij wel moet kunnen, is herkennen wanneer een gesprek niet bij hem hoort. No
 
 Triage zelf is een ander vak. De digitale assistent kan een triagegesprek voorbereiden of doorzetten, maar het gesprek en de beslissing blijven bij mensen. Wil je de verschillende manieren van digitaal triëren naast elkaar zien, lees dan het overzicht van [vier modellen voor digitale triage](/blog/digitale-triage-huisarts-4-modellen-2026). Hier gaat het alleen om wat er vóór en na dat gesprek gebeurt.
 
+Voor het werk in de spreekkamer kun je apart lezen hoe [AI-verslaglegging van het consult](/blog/ai-verslaglegging-consult-huisartsenpraktijk) werkt.
+
 ## Telefoon en chat: dezelfde regels in 2 kanalen
 
 Patiënten bellen, maar ze sturen ook berichten via de website of WhatsApp, vaak 's avonds na 18:00 of in het weekend. Een veelgemaakte fout is om voor elk kanaal andere afspraken te maken. Dan krijgt een patiënt aan de telefoon een ander antwoord dan in de chat, en weet het team niet meer welke regel geldt. Leg de afspraken daarom 1 keer vast en gebruik ze in beide kanalen:
@@ -86,11 +91,15 @@ Patiënten bellen, maar ze sturen ook berichten via de website of WhatsApp, vaak
 - dezelfde manier van vastleggen, zodat een terugbelverzoek uit de chat er hetzelfde uitziet als een uit een telefoongesprek;
 - dezelfde zin aan het begin, bijvoorbeeld "U spreekt met de digitale assistent van de praktijk", zodat niemand denkt dat hij een mens spreekt.
 
+Een concreet voorbeeld van zulke afspraken vind je bij [chatbot-antwoorden over verwijzingen en machtigingen](/blog/chatbot-verwijsbrief-vraag-machtiging-huisartsenpraktijk).
+
 Aan de telefoon gaat het om een rustige stem die duidelijk vraagt en herhaalt wat hij heeft gehoord. In de chat gaat het om korte antwoorden van 2 of 3 zinnen en een knop waarmee de patiënt in 1 tik om een mens vraagt. Hoe je zo'n stem leert omgaan met de namen van medicijnen die patiënten noemen, lees je in [een ai telefonist trainen op medicijnnamen](/blog/ai-telefonist-trainen-huisartsenpraktijk-medicijnnamen).
 
 ## Waar het gesprek landt: de overdracht aan het team
 
 Een digitale assistent is zo goed als de overdracht. Als een terugbelverzoek in een mailbox belandt die niemand bijhoudt, heb je het werk alleen verplaatst. Bepaal daarom vooraf voor elk soort verzoek 3 dingen: waar het landt, wie het oppakt en binnen hoeveel uur. Een terugbelverzoek dat om 08:15 binnenkomt, hoort bijvoorbeeld voor 12:00 afgehandeld te zijn.
+
+Hoe je die lijst in het weekritme van het team opneemt, lees je in [terugbelverzoeken bundelen tot één belronde](/blog/terugbelverzoeken-huisarts-bundelen-belronde).
 
 1. **Terugbelverzoeken** in 1 lijst die de assistente op 2 vaste momenten per dag afwerkt, bijvoorbeeld om 11:00 en om 15:00, met reden en tijdstip erbij.
 2. **Herhaalreceptverzoeken** op de plek waar het team ze al controleert.
@@ -117,6 +126,8 @@ Laat de assistentes 5 werkdagen turven waar gesprekken over gaan. Geen namen, ge
 
 Schrijf voor elke groene vraag 1 antwoord in gewone taal, gecontroleerd door de praktijk. Stel met de huisartsen de signaalwoorden en de spoedroute vast. Regel de privacy op papier: een verwerkersovereenkomst met de leverancier, een DPIA (de risicobeoordeling die de AVG vraagt zodra je de manier verandert waarop je patiëntgegevens verwerkt), duidelijkheid over waar gegevens staan en hoe lang, en een korte uitleg voor patiënten op de website. Leg ook vast dat de assistent niet meer noteert dan nodig is voor het verzoek.
 
+Loop ook de plekken na waar de site gegevens verzamelt met de gids over [NEN 7510 en AVG-vertrouwen op je praktijkwebsite](/blog/nen-7510-avg-vertrouwen-praktijkwebsite).
+
 ### Week 5 en 6: klein starten en meelezen
 
 Start bijvoorbeeld met de avonduren of met 1 soort vraag, zoals de praktische vragen. Lees de eerste 2 weken dagelijks 10 tot 15 samenvattingen mee. Waar ging het mis, welke vraag kwam vaker terug dan gedacht, welke viel ten onrechte in groen? Pas de lijst aan en breid pas uit als het team tevreden is.
@@ -138,6 +149,8 @@ Niet helemaal. Een chatbot is de schriftelijke kant. Een digitale doktersassiste
 ### Mag een digitale assistent herhaalrecepten afhandelen?
 
 Hij mag het verzoek aannemen, vastleggen en klaarzetten. De controle en het besluit blijven bij de praktijk. Leg in je kleurenlijst vast dat een receptverzoek altijd oranje is: vastleggen door de assistent, afhandelen door het team. Spreek ook af binnen hoeveel werkdagen het team een verzoek afhandelt, bijvoorbeeld 2, en laat de assistent dat aan de patiënt noemen.
+
+In het stappenplan voor [herhaalrecepten afhandelen zonder telefoontjes](/blog/herhaalrecept-aanvragen-zonder-telefoontjes-huisartsenpraktijk) lees je hoe je die taken verdeelt.
 
 ### Wat gebeurt er als een patiënt een mens wil spreken?
 
