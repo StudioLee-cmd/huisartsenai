@@ -7,6 +7,7 @@ image: "/images/blog/toegankelijkheid-website-ouderen-huisartsenpraktijk.jpg"
 authorSlug: "tim-van-der-lee"
 tags: ["Toegankelijkheid", "Website"]
 cluster: "website"
+updated: "2026-12-21"
 ---
 
 Stel je voor: mevrouw is 81, heeft een tablet van haar kleinzoon gekregen en wil een herhaalrecept aanvragen. Op de homepage van haar praktijk staat een grote foto, een lichtgrijze tekst op een witte achtergrond en een menu met zeven woorden. Ze vergroot de tekst, maar dan valt de helft van de knop buiten het scherm. Na twee minuten pakt ze de telefoon. Toegankelijkheid van je website voor ouderen is geen technisch randje: het bepaalt of je digitale route werkt voor een groot deel van je patiënten, of dat die groep alsnog de lijn belt.
@@ -64,6 +65,8 @@ Contrast en vergroten zijn de regels. Daarnaast zijn er een paar praktische keuz
 ## Taal: eenvoudig en kort
 
 Een praktijkwebsite is geen folder. De lezer wil één ding weten: hoe regel ik dit? Schrijf daarom zoals je aan de balie zou praten.
+
+Ook als je een patiëntenstop aankondigt, kun je met [duidelijke communicatie over de patiëntenstop](/blog/patientenstop-huisartsenpraktijk-communiceren) voorkomen dat patiënten naar de telefoon grijpen.
 
 - **Gewone woorden.** "Uitslag" in plaats van "diagnostische bevindingen". "Herhaalrecept" in plaats van "receptuur".
 - **Eén boodschap per alinea.** Openingstijden en vakantiesluiting horen niet in dezelfde zin.

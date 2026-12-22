@@ -7,6 +7,7 @@ image: "/images/blog/keuzemenu-telefoon-praktijk-patienten-niet-wegjagen.jpg"
 authorSlug: "tim-van-der-lee"
 tags: ["Telefoon", "Spoed"]
 cluster: "voice-ai"
+updated: "2026-12-21"
 ---
 
 Bel je eigen praktijk eens op vanaf je mobiel, op een dinsdagochtend om half negen. Tel hoe lang het duurt voordat je de eerste keuze hoort, en hoeveel keuzes er volgen. Bij veel praktijken is dat een welkomsttekst van twintig seconden, een mededeling over de griepprik, en daarna zes opties waarvan de patiënt er pas bij de vijfde zeker weet dat het de goede is. Het keuzemenu van de telefoon in je praktijk is vaak het eerste wat een patiënt van je hoort, en tegelijk het stuk dat het minst vaak wordt herschreven.
@@ -79,6 +80,8 @@ Zeg "uitslag" en niet "laboratoriumuitslagen". Zeg "herhaalrecept" en niet "rece
 
 Een melding over de griepprik interesseert alleen wie voor de griepprik belt. Zet hem in de wachtrij van die keuze, of op de website, niet in de opening.
 
+Leg voor aangepaste tijden de route naar de waarneming vooraf vast in je [plan voor bereikbaarheid in de vakantieperiode](/blog/vakantie-bereikbaarheid-praktijk-regelen).
+
 ## Voorbeeld: een menu van 50 naar 20 seconden
 
 Voorbeeld met ronde getallen. Stel dat een praktijk een opening heeft van ongeveer 50 seconden: een welkomsttekst, een mededeling over vakantie, een verwijzing naar de website en daarna zes keuzes. De spoedkeuze komt als derde.
@@ -105,6 +108,8 @@ Voor de keuze recepten kan de route bijvoorbeeld zijn: een korte uitleg dat een 
 ## Het alternatieve kanaal noemen, zonder weg te sturen
 
 Veel praktijken zetten in hun menu: "Kijk ook eens op onze website." Dat klinkt behulpzaam, maar voor iemand die al belt, voelt het als wegsturen. Beter werkt een concrete verwijzing bij de keuze waar het past: bij recepten de online aanvraag, bij openingstijden de site.
+
+Welke informatie patiënten al zoeken voordat ze bellen, lees je in [wat patiënten googelen voordat ze de praktijk bellen](/blog/wat-patienten-googlen-voordat-ze-praktijk-bellen).
 
 Op de website kan een [ai chatbot voor huisartsen](/chatbot) die eenvoudige vragen dag en nacht beantwoorden. Dan hoeft je menu er geen aparte keuze voor te hebben, en blijft de telefoon vrij voor wie echt wil bellen. Spreekt een deel van je patiënten slecht Nederlands, dan kan een taalkeuze vooraan in het menu helpen. Hoe een telefonist dat opvangt, lees je in ons stuk over [de meertalige ai-telefonist](/blog/meertalige-ai-telefonist-huisartsenpraktijk).
 

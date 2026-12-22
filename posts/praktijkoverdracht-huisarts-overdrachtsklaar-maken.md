@@ -7,6 +7,7 @@ image: "/images/blog/praktijkoverdracht-huisarts-overdrachtsklaar-maken.jpg"
 authorSlug: "tim-van-der-lee"
 tags: ["Praktijkmanagement", "CRM"]
 cluster: "branding"
+updated: "2026-12-21"
 ---
 
 Een huisarts die over vijf jaar wil stoppen, denkt meestal eerst aan de opvolger: wie neemt de praktijk over, en wat is ze waard? De vraag die daarvoor komt, krijgt minder aandacht: kan iemand anders deze praktijk morgen draaien zonder jou? In veel praktijken zit het antwoord voor een groot deel in het hoofd van de praktijkhouder. Hoe de wachtrij werkt, welke afspraken er met de apotheek zijn, wie de wachtwoorden van de website heeft. Dat werkt zolang jij er bent. Bij een praktijkoverdracht is het een risico, voor de opvolger en voor jou.
@@ -80,6 +81,8 @@ Een domeinnaam die op je privénaam staat, of een Google-profiel dat aan je pers
 ## De praktijk online: herkenbaar zonder jouw naam
 
 Patiënten zoeken online naar hun huisarts. Staat de praktijk vooral onder jouw naam bekend, met jouw naam in de domeinnaam en op elk profiel, dan moet bij een overdracht alles om. Een praktijknaam die los staat van de huidige huisarts, maakt de overgang voor patiënten rustiger.
+
+Loop bij een nieuwe website ook de [toegankelijkheid voor oudere patiënten](/blog/toegankelijkheid-website-ouderen-huisartsenpraktijk) na, zodat zij hun vertrouwde contactroute kunnen terugvinden.
 
 Zorg daarnaast dat de praktijkinformatie overal klopt: adres, telefoonnummer, openingstijden. Hoe je dat bijhoudt, lees je in ons stuk over [praktijkinformatie up-to-date houden](/blog/praktijkinformatie-up-to-date-huisarts-nap). Een vindbare praktijk met een eigen website is iets wat de opvolger overneemt. Heb je nog geen site die los van jouw naam staat, dan is een [gratis website voor huisartsen](/gratis-website) een eenvoudige eerste stap.
 
