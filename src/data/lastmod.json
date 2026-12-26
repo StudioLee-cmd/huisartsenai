@@ -1,83 +1,103 @@
 {
  "administratie-huisartsenpraktijk-uren-terugwinnen": {
-  "lastmod": "2026-11-12T19:31:55+01:00",
-  "sha256": "b391ef785435652900f9fc78150a04445342642ce81e88090129b91fe11a7e13"
+  "lastmod": "2026-11-20T15:50:26+01:00",
+  "sha256": "f7f4c6b3e7c590c0fced1b2afc86642d3dcfd29031f9665a1fb982f01dfce309"
  },
  "afspraak-herinneringen-huisarts": {
-  "lastmod": "2026-11-12T19:31:55+01:00",
-  "sha256": "dce432d092ba111b0ea872558b8fee1ebf6b5587b134d191edba66a1079c466d"
+  "lastmod": "2026-11-20T15:50:26+01:00",
+  "sha256": "64d753ae7564149a5c5c29382c43a3162269961f58de16bc70ad144379350217"
  },
  "ai-chatbot-huisartsenpraktijk-4-vragen-veilig-automatiseren": {
-  "lastmod": "2026-08-05T10:12:16+02:00",
-  "sha256": "45603ffa1f76e6fb725d1c30aeed9ee1ed8dd925202367f3d9e6cf9cd765769a"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "4a8d2586923e0d6097169f1a0dfb25eaabd5a8691d50817e91519d2dd73ae5c8"
  },
  "ai-chatbot-trainen-huisartsenpraktijk-data": {
-  "lastmod": "2026-06-21T21:14:57+02:00",
-  "sha256": "13fc7a35a4b4fb3da5eea966ba069c227c8fbb8f64287a123e3036e7cc443e9c"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "ba7116a9bd26ae2b6ce638682c30d53d670d21692845fe3ca659f9417e957bcb"
  },
  "ai-telefonist-trainen-huisartsenpraktijk-medicijnnamen": {
-  "lastmod": "2026-11-12T19:31:55+01:00",
-  "sha256": "fd848b782ae5c11374a6e3e481a24c0016976d0da61c3edc9bdaceba81876caa"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "fd699799675a953278dc8ad606406a9ecfd79ccfc477c7a8d02a328c1aacf424"
+ },
+ "ai-verordening-huisartsenpraktijk-ai-telefonist-chatbot": {
+  "lastmod": "2026-12-23T02:11:22+01:00",
+  "sha256": "122460781da35cf3d6b47d38dfbab52919843f8b280f2723303ff4062868dae9"
  },
  "ai-verslaglegging-consult-huisartsenpraktijk": {
   "lastmod": "2026-11-15T05:19:57+01:00",
   "sha256": "7b27df9a0487e60cc16fc1f4127d211ec6fdd99f1787f30f13c3d8896da14058"
  },
  "ai-voor-huisartsen-praktijk-efficientie": {
-  "lastmod": "2026-11-12T19:31:55+01:00",
-  "sha256": "51524e33798905ead00074df2086c190a4a5e1fb9fade221447c29dd49fac05f"
+  "lastmod": "2026-11-20T15:50:26+01:00",
+  "sha256": "0f5b56fd395823400413139e667b29ba8c20884a0d08aa2eece6cce31b12395b"
  },
  "avg-patientfotos-toestemming-huisartsenpraktijk": {
-  "lastmod": "2026-11-12T19:03:56+01:00",
-  "sha256": "61237ea708c71b06146fa08749318a2f866299eb4278403e852b7e7cfc95d71f"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "f27871e95d0d9277b00d56c5dc029a6a8ffdfeb0ac247c7c17566abd40bffe01"
  },
  "avondbandje-huisartsenpost-kosten-uitleggen": {
-  "lastmod": "2026-11-12T19:03:56+01:00",
-  "sha256": "b7964424ccfab8a9b724349ad0af9680ac9003f31daa0d9076689d41ad61f6af"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "33056df815f6312337d262d0e26e43efe4d8c8cad64136a9f2792fcb768b1652"
+ },
+ "beeldbellen-inrichten-huisartsenpraktijk": {
+  "lastmod": "2026-12-21T06:27:57+01:00",
+  "sha256": "14b82a99b51fcdd766f4219437a474b4ad059e9c0632a0257dafd5de57572781"
  },
  "bereikbaarheid-huisartsenpraktijk-verbeteren": {
   "lastmod": "2026-11-12T19:31:55+01:00",
   "sha256": "0ff4a7503f122a73ba802172c7daa41ef53e1b9861ed6c97bb6b2dfdbb8c694a"
  },
  "beste-his-systeem-2026": {
-  "lastmod": "2026-11-12T19:31:55+01:00",
-  "sha256": "18ad6ff4764ebd32190e8da454173cdfe160c959242deb15068d191c371b3edf"
+  "lastmod": "2026-11-20T15:50:26+01:00",
+  "sha256": "56e44f2dffbad524fe66c2d45b655225365613c398d69dbdbba76671d424ab4a"
  },
  "branding-huisartsenpraktijk": {
-  "lastmod": "2026-11-12T19:31:55+01:00",
-  "sha256": "361c372c10b843f286e49f1acd9fcab9596c0eb67cac08e2dfca8273e69c2e75"
+  "lastmod": "2026-11-20T15:50:26+01:00",
+  "sha256": "d4776f65be56f750a8b30b909e4fe07cf684fa5584b83a838402fb8d6bee9ee0"
  },
  "chatbot-functies-huisartsenpraktijk": {
-  "lastmod": "2026-11-12T19:03:56+01:00",
-  "sha256": "a3f56eccb5b7287062a772b1a13a1d9c0d591c25390cb6d4000b35daaeb7cadb"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "225b3bd2c71ef481e1e25d8993ccf3ac4a989f2f507d9e09142d18f40d8f35fc"
+ },
+ "chatbot-routering-uitslagvragen-assistente-huisartsenpraktijk": {
+  "lastmod": "2026-11-30T02:15:48+01:00",
+  "sha256": "da5073979a6283bd1ed40336e396407a6455e732b62411c839334c69ba910f36"
+ },
+ "chatbot-verwijsbrief-vraag-machtiging-huisartsenpraktijk": {
+  "lastmod": "2026-11-30T02:15:48+01:00",
+  "sha256": "2c58b3ee6ea603d3134a4436202b58865395f73b5179004893d83c3c002b1abe"
  },
  "crm-implementatie-huisartsenpraktijk": {
-  "lastmod": "2026-08-03T23:13:26+02:00",
-  "sha256": "5d2df2f9fc5b0fd44a3ffff6275a900b024de1e2f3aeb8d0d7640d751b45b7f0"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "d2cdda527522eda8c99d4252f37c068cc56959074df8cc9a88b3267fff8bfa7c"
  },
  "cross-sell-ketenzorg-huisartsenpraktijk": {
-  "lastmod": "2026-11-12T19:03:56+01:00",
-  "sha256": "b6fc25abb9f035915bacc920d6b60dad7f778f3d3d776acc9df254f232d0b37d"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "7cc79271806d05448d0790204389355da881dbdf9c4d8cb694a40d9f1ca76b69"
+ },
+ "digitaal-postvak-huisartsenpraktijk-overdracht-assistente": {
+  "lastmod": "2026-12-23T02:11:22+01:00",
+  "sha256": "e0326585bc9cd40dee78f7024b3283a87f0e1d2e28626b4c28c883c7d427ec4a"
  },
  "digitale-doktersassistent-wat-het-wel-en-niet-doet": {
-  "lastmod": "2026-11-12T17:30:19+01:00",
-  "sha256": "c05e3385e920bdf8c08b1a1ce4c37b94777034d5c4b022aba5f87080ab28aa44"
+  "lastmod": "2026-12-21T06:27:57+01:00",
+  "sha256": "1b58600b50432b2a215d1a53edb64aae46ff55b19cf5b0a6129268a684f0e3b9"
  },
  "digitale-triage-huisarts-4-modellen-2026": {
-  "lastmod": "2026-11-12T19:03:56+01:00",
-  "sha256": "72bd5a3440031274f5d2389dd1f9b81bd18600cf46ddeeae174e85642c0c816d"
+  "lastmod": "2026-11-20T15:50:26+01:00",
+  "sha256": "4fdf5e45e31e7c6d3d6b937667d6d0cb225e058d84f2f3733ec39ed07cbb013e"
  },
  "digitale-triage-huisarts-wachttijden": {
-  "lastmod": "2026-11-12T19:31:55+01:00",
-  "sha256": "5745e52b9be6d598b85125cbafdd12c99adc9ec8bdd539376ec166ef57d8ef74"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "f5c976d218b48b660974799cb44d6aa95850c6b467a941b89e57f5d33a2538be"
  },
  "digitale-wachtlijst-huisartsenpraktijk-nieuwe-aanmeldingen": {
-  "lastmod": "2026-11-12T19:31:55+01:00",
-  "sha256": "6be1266259d17236cbc726a559a886d33d7030c215815f26e055f622e90d7949"
+  "lastmod": "2026-11-20T15:50:26+01:00",
+  "sha256": "ef052bc0ba24d531d97c93cc86435eb2928b5ad19e17701a8f309e6c956b18c4"
  },
  "e-consult-inrichten-huisartsenpraktijk": {
-  "lastmod": "2026-11-12T19:31:55+01:00",
-  "sha256": "aade024ae4e84c74eec88007d2b94591ee53b45c4b3b4d599ef094a1e67c1505"
+  "lastmod": "2026-12-18T00:47:17+01:00",
+  "sha256": "32c157b89c3e1ec67298c8648f01609327d16195a2709f0079d508ff51930b3f"
  },
  "e-health-stack-luscii-quli-mijnquarant-vergeleken": {
   "lastmod": "2026-11-12T19:31:55+01:00",
@@ -88,160 +108,176 @@
   "sha256": "a74a0f1ddb21f6517a179c86e3ef5efb723e1e7660ee79a04b466cee9f013cb1"
  },
  "faq-pagina-huisartsenpraktijk-welke-vragen-erop": {
-  "lastmod": "2026-11-12T19:03:56+01:00",
-  "sha256": "36d38646e7c737fb35ae7ad6fb54fdc2e62cc2ed5390d3b8d6239a28f7693f35"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "6311ebcce51c4ca3093b1f8e7cb43837eb82e77ff0915b17fde01d0374ffb81c"
  },
  "google-bedrijfsprofiel-huisarts": {
-  "lastmod": "2026-11-12T19:03:56+01:00",
-  "sha256": "38c164515f502ec75fde8e522c27ad7b07369e75cced7e3870afe695dc3931c8"
+  "lastmod": "2026-11-20T15:50:26+01:00",
+  "sha256": "cbd015afbc0040b56e733d22ff8e759bfcbc8f44aefe99b2621e79605e74f0ca"
  },
  "google-posts-contentkalender-huisartsenpraktijk": {
-  "lastmod": "2026-11-12T19:03:56+01:00",
-  "sha256": "ad8b7552202cdde8f28455879f8460db67d855ee58b156363ad6a4aba492deda"
+  "lastmod": "2026-11-20T15:50:26+01:00",
+  "sha256": "6a6008b175e986eb210cb0aab635991f990bd371320e2de53f47e42007daf85e"
  },
  "google-qa-sectie-huisartsenpraktijk": {
-  "lastmod": "2026-11-12T19:03:56+01:00",
-  "sha256": "80c029d6c06ac09c760843c0497efd430b5289830f43f3fc300bb755a3a54d61"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "fcf92c2ea53c8404806eb4f6f12777b7e20d5e882559d65757425ca00f966a37"
  },
  "griepvaccinatie-campagne-huisartsenpraktijk-6-weken-protocol": {
-  "lastmod": "2026-11-12T19:31:55+01:00",
-  "sha256": "ef65a96f23278bbc0ec56011fe4066da95dac7a91dfd65d10f89e564632a0c55"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "aba621cea78e07a22e7e331a537fc0a3455c25aa34061760497af0d6649e1cfd"
+ },
+ "herhaalrecept-aanvragen-zonder-telefoontjes-huisartsenpraktijk": {
+  "lastmod": "2026-11-27T01:49:00+01:00",
+  "sha256": "a13b2b0834543513ba374663b1c86e4ab02c38af4374b0f8ba467f22717f30b9"
  },
  "his-migratie-draaiboek-huisartsenpraktijk": {
-  "lastmod": "2026-11-12T19:31:55+01:00",
-  "sha256": "29a5a9c9a5c0593ae68f04f61bb1773623919c889e32faabfc6a6a8e01f80dea"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "587517e1ad6547d43fc7aea999daa4c10e8df063b68b2baab956e4ddf601dc91"
  },
  "hoe-ai-huisartsen-helpt": {
   "lastmod": "2026-11-12T19:03:56+01:00",
   "sha256": "a40e8df6e0c20bc42ab2c7a4eab7f80111f6436edbb41ef2c33287003073206f"
  },
  "hoe-huisartsenpraktijken-ai-inzetten-patientcommunicatie": {
-  "lastmod": "2026-11-12T19:31:55+01:00",
-  "sha256": "39dccbef678c2894fb88ec51a6ddabc38c73826afa934b2eafe3c6be1dfe81e4"
+  "lastmod": "2026-11-20T15:50:26+01:00",
+  "sha256": "0f052cf045959fe1cbf9e536d0ef82a6781853e611add28cb33a223108519a24"
  },
  "huisarts-vindbaar-chatgpt-ai-search": {
-  "lastmod": "2026-11-12T19:31:55+01:00",
-  "sha256": "ee34756cc982676ef0a68569987dfe16319ae74500ddbadfb64bfc2795f58253"
+  "lastmod": "2026-11-15T16:22:59+01:00",
+  "sha256": "522f129f1ee2c6c4369c0b72d20608c675c4e4acdd1693c386261c02ccde9d26"
  },
  "huisartsenpraktijk-automatiseren": {
   "lastmod": "2026-11-12T19:31:55+01:00",
   "sha256": "f7eb941d3bdc66a47541878b6887d1c8eb9c349ce9c5642c9000e269a27dda33"
  },
  "huisartsenpraktijk-benchmarken-6-datapunten": {
-  "lastmod": "2026-11-12T19:31:55+01:00",
-  "sha256": "273566f503d5af96ed36cfc35832dffed70d4babdb433513a3477146d650f149"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "6c8a36550978e86500f65ee4323d97fa379d5f5d28e82a61170b62155fe80e79"
  },
  "huisartsenpraktijk-maandagochtend-telefoonpiek-oplossen": {
-  "lastmod": "2026-11-12T19:31:55+01:00",
-  "sha256": "2d5cbfd999c0f9ec65fd754055a912657e8601aa70a826968ae24ece29881269"
+  "lastmod": "2026-11-20T15:50:26+01:00",
+  "sha256": "2649b4ab2eab944de2e5c42b1d088104203e7484b1838b46f2726a378546fa5c"
  },
  "huisartsenpraktijk-no-shows-herinnering-flow-drie-kanalen": {
-  "lastmod": "2026-11-12T19:03:56+01:00",
-  "sha256": "8b584a57f4fa7581ffd7449fb2ac5190b8558e1becb03c20673842aaf37017f8"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "d42bf2e88ef8000b96691b82fcf09c91248e7a7e78c48ccf95dafb7bbd097127"
  },
  "huisartsenpraktijk-vindbaar-google-lokale-seo": {
-  "lastmod": "2026-11-12T19:03:56+01:00",
-  "sha256": "588fc59b4274a73132c96fec117b85910677c9c95b28ba2bdef340fbab07969b"
+  "lastmod": "2026-11-20T15:50:26+01:00",
+  "sha256": "459030abf9a9974b851805f3a1dc294d12da93de8e1dc7a17a39ece9115fd5a8"
  },
  "huisartsenwebsite-minder-telefoon": {
-  "lastmod": "2026-11-12T19:31:55+01:00",
-  "sha256": "9300902c7100b4bfc96bf85c1853625f710ac34b38f66f1877cb9ce512052d03"
+  "lastmod": "2026-11-20T15:50:26+01:00",
+  "sha256": "1be08a86c3235f329db6cc2ce49248427f4e870930655f9c2e26a1a114dc5bee"
  },
  "instagram-contentkalender-huisartsenpraktijk": {
-  "lastmod": "2026-11-12T19:03:56+01:00",
-  "sha256": "46b84199e70e8cf20896b78febb31ba860fbdc39349188729d03d60404caf570"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "9989043a1cd17a7cef01b912dfa0154947a01b8d23e6c8c9c764b0ad7c9b5a57"
  },
  "instagram-reels-huisartsenpraktijk-avg-veilige-formats": {
-  "lastmod": "2026-11-12T19:31:55+01:00",
-  "sha256": "9d5df34c43ab73db43017ec93ff0632437836469d5bae6aebb7306b75f691fcb"
+  "lastmod": "2026-11-15T16:22:59+01:00",
+  "sha256": "7a3e43fe64b28edc99a49485005d1aea093d15cdf7d9a1e8f17cba0838cd758e"
+ },
+ "keuzemenu-telefoon-praktijk-patienten-niet-wegjagen": {
+  "lastmod": "2026-12-21T06:27:57+01:00",
+  "sha256": "dab5f48b2e2cda2d91eca1b01d37687e79759199d3de0fa88d552b30b16f3295"
  },
  "klantbehoud-huisarts-patientrelatie": {
-  "lastmod": "2026-11-12T19:31:55+01:00",
-  "sha256": "d886b29c78a762820c08ff5eb11664d5a02dca08a584c1f0d2e7ef515a810f94"
+  "lastmod": "2026-11-20T15:50:26+01:00",
+  "sha256": "e94a37e580f294508326a63110afd6b4e2aa571c3ecfeac7d612b9a9d2cded1c"
  },
  "klanttevredenheid-huisartsenpraktijk-verbeteren": {
-  "lastmod": "2026-11-12T19:31:55+01:00",
-  "sha256": "fa9a116c2ffadae6d8013d8b44667e51d33117955dcf8389824f01de696f6f57"
+  "lastmod": "2026-11-20T15:50:26+01:00",
+  "sha256": "5b8e92b77779fef9344328e167bbecd0ee1c001e95dbae77f818722b33679450"
  },
  "live-chat-of-ai-chatbot-huisartsenpraktijk": {
-  "lastmod": "2026-11-12T19:31:55+01:00",
-  "sha256": "3b21f8035b03bfa92f85e7940f8a42ea89fec9b2527017fc599fdbc3b0f9ff39"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "c8e7781de10da036613de09cd66bd151bd5780cb7adb26dee116abaa8f53b7ba"
  },
  "lokale-vindbaarheid-huisarts-google-maps": {
-  "lastmod": "2026-11-12T19:31:55+01:00",
-  "sha256": "a50d64b58790a507aa11808f44f203e576dada265df59d8afc354c1deddc3f57"
+  "lastmod": "2026-11-20T15:50:26+01:00",
+  "sha256": "74d4fb5a6dd959e12ccbb37941ef55344d26f33fc41a05785e413178d2de9737"
  },
  "meer-google-reviews-huisartsenpraktijk": {
-  "lastmod": "2026-11-12T19:03:56+01:00",
-  "sha256": "2465d65b2bf25983aa6a77a78f357bafeb47bc4f0d8b35079fad9bd8e825b7d8"
+  "lastmod": "2026-11-20T15:50:26+01:00",
+  "sha256": "15c5818917c501847a4948bd5302a7d1ed3ded05d1efd10739896f9eda3f37b8"
  },
  "meertalige-ai-telefonist-huisartsenpraktijk": {
-  "lastmod": "2026-11-12T19:31:55+01:00",
-  "sha256": "e03dc3448897f7ae62d36473ee25ccfc628652b1f217b0c437a45805113d8847"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "0c4f56bdde853052e6b1d31ca5d4ccc1889a5c5ebf51eec475433a60413396b0"
  },
  "mond-tot-mondreclame-huisarts": {
-  "lastmod": "2026-11-12T19:31:55+01:00",
-  "sha256": "09fa375510ce57314d6309876df8edc00fbea374320bd4e4826d0a23894fef88"
+  "lastmod": "2026-11-20T15:50:26+01:00",
+  "sha256": "d8670d2ec38c231d41c0fa7aec52deed4972f672fa80deb58f8633bea2b2936b"
  },
  "multi-locatie-crm-huisartsenpraktijk-patientenbestand": {
-  "lastmod": "2026-11-12T19:31:55+01:00",
-  "sha256": "565d3274fcfd21e632859a1d80de0cc378ba0ad50e0b4bd8700e63755f77822d"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "135f187410194d8aef91b43449f9db870decb0682200cdfc14a0f3de59b11fbb"
  },
  "nazorg-na-consult-huisartsenpraktijk-patientvertrouwen": {
-  "lastmod": "2026-11-12T19:31:55+01:00",
-  "sha256": "57db3c3c9da3f89ceeba530a0c39000e07e91df0aad8eef721672bf5036752b7"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "84330e3defb7604e10a4acef23c96495d2e1fc71ff00811c2b0acb954468f771"
+ },
+ "nen-7510-avg-vertrouwen-praktijkwebsite": {
+  "lastmod": "2026-12-21T06:27:57+01:00",
+  "sha256": "69b35fb745800e2d2b60b0c26d3468207d322589ba655a0f1dbf8be561b6ec15"
  },
  "nhg-richtlijnen-tonen-huisartsen-website-trust": {
-  "lastmod": "2026-11-12T19:31:55+01:00",
-  "sha256": "6beee9e5c694d45fcafe2a34a35e8badd0ad055659e8d0f907329e4b9162d49c"
+  "lastmod": "2026-11-15T16:22:59+01:00",
+  "sha256": "5087863deed9d1851f96f9b273e3f4cfa23984c20422a3786ecbbd7bea95e494"
  },
  "nieuwe-patienten-werven-huisarts-online": {
-  "lastmod": "2026-11-12T19:31:55+01:00",
-  "sha256": "d2836bbd9299e1861305332388b09e0554e706853132d326245fb4883f9cc04f"
+  "lastmod": "2026-11-20T15:50:26+01:00",
+  "sha256": "2ba6545660ab14269dffafe49003ff17ac081dc9ae78e4b405987875181be455"
  },
  "no-show-protocol-huisartsenpraktijk-3-modellen": {
-  "lastmod": "2026-11-12T19:31:55+01:00",
-  "sha256": "548720ea75009963e801c23f1edc0c4ce95883cb06f0129a3152b8512febd1d0"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "211572126fc19307cb106998df1d743982277fda00a7af6c174398f813fae050"
  },
  "no-shows-huisartsenpraktijk-voorkomen": {
-  "lastmod": "2026-11-12T19:31:55+01:00",
-  "sha256": "720d8e6873054791901c6e9e581610436eb6b25124bb51cce269f0abe6400142"
+  "lastmod": "2026-11-20T15:50:26+01:00",
+  "sha256": "956b4e0ab9b60151895e71de25fe38fdbdeb1aadcb1cee30b67be6148238237e"
  },
  "online-afspraken-maken-huisartsenpraktijk": {
-  "lastmod": "2026-11-12T19:03:56+01:00",
-  "sha256": "bbf8f0a38e3b99ea0470ce963a4ad4e02ceae9eed4908b45b311504f7b55ad1b"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "fd2344c645036c37c2c91d0276dbe3abbbec780f487003885be4a5f4107f28d6"
  },
  "online-reputatie-huisarts-vertrouwen": {
-  "lastmod": "2026-11-12T19:31:55+01:00",
-  "sha256": "df63606a93fe41995bdfd02bfcd5a2e930e3b6abfea94345709e16e2260e7c34"
+  "lastmod": "2026-11-20T15:50:26+01:00",
+  "sha256": "4256a051630e465081783a8559d2e3d10281be97e41b99ea9f52924fee4ac483"
  },
  "overbooking-huisartsenpraktijk-slim-plannen": {
   "lastmod": "2026-11-12T19:31:55+01:00",
   "sha256": "a685d1176f3856f902f335d665440fbd6d5c19464d27f7c73b964728eb0b7570"
  },
  "pagina-per-praktijkdienst-huisartsenpraktijk": {
-  "lastmod": "2026-11-12T19:03:56+01:00",
-  "sha256": "dbe9e06e9908897ba0bac20b67b0d4ce276e2b8cfb90ca802593f1a202db5bb9"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "0da7cbf48dfac483dbef23f646acd7621865d350e1f7cba5b9591466e60e683a"
  },
  "patient-aanmelding-huisarts-opvolging": {
-  "lastmod": "2026-11-12T19:31:55+01:00",
-  "sha256": "c5d3680b127d3b4afbc0f95118432d90d63a7ce124ab89667415b2048d2c7234"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "6b40a245c76838180fd7f1a58de2e2d76fb60c9a5834da68a00de5d9db5c9b0f"
  },
  "patient-intake-online-huisarts": {
-  "lastmod": "2026-11-12T19:31:55+01:00",
-  "sha256": "d530f17c7174fa19eef9dfd75a89273a4408751f2a28c8df988e071dedd1d55d"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "bb16128fe915afe179e87ae8887d6a91de4eb92a7876fd198d5771b213b5b7b1"
  },
  "patientbeoordelingen-huisarts-automatiseren": {
-  "lastmod": "2026-11-12T19:31:55+01:00",
-  "sha256": "5e7e60aa271b762d44b97aaa0328460f891e53a6a30c5caeccd9b595850196ae"
+  "lastmod": "2026-11-20T15:50:26+01:00",
+  "sha256": "799ca16f43d32e252f4b8013d480f94b379e4fec9e83851c35f79b1fd829458a"
  },
  "patientcommunicatie-digitaliseren": {
-  "lastmod": "2026-11-12T19:31:55+01:00",
-  "sha256": "4584e4e791d79c858ae82b982ccdb0b060c6e9753366f8a67f167c2ed73cab58"
+  "lastmod": "2026-11-20T15:50:26+01:00",
+  "sha256": "17ee746e8b9beb041d6788614e0bec88f6aedde371f88c82f6d0a30e2e6483db"
  },
  "patientenportaal-kiezen-huisartsenpraktijk": {
-  "lastmod": "2026-11-12T19:31:55+01:00",
-  "sha256": "7490bc9e2e55f4b18f19993527214dd86bdf1179c5c73992ed5a5d1e023b3d39"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "cc1c9b97dd3fc693fa54adbddaa81db5416bd6b30234d8b4aa097701bccc3d63"
+ },
+ "patientenstop-huisartsenpraktijk-communiceren": {
+  "lastmod": "2026-12-18T00:47:17+01:00",
+  "sha256": "8e8164aec4013e4bd99289c531eb1bd6a97ddaaa6ffdb9a7ca04a5f75d378d36"
  },
  "patientreviews-privacy-huisarts-ethisch-verzamelen": {
   "lastmod": "2026-11-12T19:03:56+01:00",
@@ -252,99 +288,147 @@
   "sha256": "3f41fa3fa0b68d00d4ec32fa6c9a1425c4e1cc3c7f811fe9244f54cecfc116c4"
  },
  "personeelstekort-huisartsenpraktijk-technologie": {
-  "lastmod": "2026-11-12T19:31:55+01:00",
-  "sha256": "afc64c3386d0c59f2191dc77e22ce70242f034dbf6909eb2a2bfbf7ed19f6fab"
+  "lastmod": "2026-11-20T15:50:26+01:00",
+  "sha256": "b7fd6a5e2cc6afd64fd4181fabfe8fafe02d33a8c9d320136fe99f4022bbbae9"
+ },
+ "post-uitslagen-digitaal-verwerken-huisartsenpraktijk": {
+  "lastmod": "2026-11-26T18:26:49+01:00",
+  "sha256": "d6ea6652bab663612adf63559298724b919cd934d421ed651cc89b5405b4bc0f"
+ },
+ "postvak-trieren-huisartsenpraktijk-uitslagen-post": {
+  "lastmod": "2026-12-16T06:54:17+01:00",
+  "sha256": "4618cdb7d91ba81e05526ef7bd6ea6f2e97fa3154d4b958b6b36bf9bdc5788da"
  },
  "praktijkinformatie-up-to-date-huisarts-nap": {
-  "lastmod": "2026-11-12T19:31:55+01:00",
-  "sha256": "efec16a78ef7d419e70a30465ae1cee4b534913088bd053e52dd35ccd7f59a4b"
+  "lastmod": "2026-11-20T15:50:26+01:00",
+  "sha256": "00416d30fd4a2da2668c99f0ebc7c01ec45a27402c64d272dd060e14cd6d37d6"
  },
  "praktijkmanager-huisartsenpraktijk-taken-weekritme": {
-  "lastmod": "2026-11-14T16:41:54+01:00",
-  "sha256": "f11e79d254442c99f5157cdf2f49af3ea9ce65f60f31a50307c9f8afd41bb3c7"
+  "lastmod": "2026-12-21T06:27:57+01:00",
+  "sha256": "77b71bef9b09728d711d549d915034aeb87c335d4e831cf9d0d9f9ea48adb160"
+ },
+ "praktijkoverdracht-huisarts-overdrachtsklaar-maken": {
+  "lastmod": "2026-12-21T06:27:57+01:00",
+  "sha256": "74e9e3aaa379aa6d60cd72fe2c3951de5b819a39216d9d306d8bb50b1c3193d5"
  },
  "preventieve-ketenzorg-recall-huisartspraktijk-risicopatienten-kwartaal": {
-  "lastmod": "2026-11-12T19:31:55+01:00",
-  "sha256": "bb6ae8af39a72972187f20cbd619c78add406f3b467d2d4e0dff21bbf58a09fd"
+  "lastmod": "2026-11-20T15:50:26+01:00",
+  "sha256": "3d46747ea2641ed428421fa46d11aeeb9b886ed734e8e114391510c22205e019"
  },
  "preventieve-zorg-huisarts": {
-  "lastmod": "2026-11-12T19:31:55+01:00",
-  "sha256": "96e17158abde76f5e98f389ec9ae6a0e7518d130c931f773269983e7fe52c6df"
+  "lastmod": "2026-11-20T15:50:26+01:00",
+  "sha256": "076a0ef607991db8c3f782ee30e691910f6e40fa4ef64b966a94cab4fd131864"
  },
  "review-hardware-huisartsenpraktijk-nfc-qr-poster": {
-  "lastmod": "2026-11-12T19:03:56+01:00",
-  "sha256": "ba09eaed3ce9d1731ce941a62211c37f35d92322c70f8303bcbdf0218bf0fc13"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "2cf8158df7926fb9a696685da2ef6ddf81400aa255a311e91b8f0fcfd4d3fb95"
  },
  "review-timing-huisartsenpraktijk-welk-moment-kan-wel": {
-  "lastmod": "2026-11-12T19:03:56+01:00",
-  "sha256": "addde686d3458d8b47cd8b4f59dd1637a3bbeaba0619f88e111b712739e7294d"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "4b64dbbbb20c363165f4719598880d18c88b0e32a33e0a47b873c57115b3405f"
  },
  "reviews-verzamelen-huisartsenpraktijk": {
-  "lastmod": "2026-11-12T19:31:55+01:00",
-  "sha256": "e681ea907e0686a0293dc63af14e728e32f7ad1b7edb994543d247242e148686"
+  "lastmod": "2026-11-20T15:50:26+01:00",
+  "sha256": "a4b31cc85d1c1668754d5edd4f67e50f380afd523a73f297dea1f8a0e12f25d9"
  },
  "samenwerken-als-huisarts-ketenzorg": {
-  "lastmod": "2026-11-12T19:31:55+01:00",
-  "sha256": "efb257f06f10baf81495c010f551218404d3c9b85067948b1588afd782d3ba62"
+  "lastmod": "2026-11-20T15:50:26+01:00",
+  "sha256": "0f789e49e48174c937d9b1ffc8ce7ddd77e4b2a3d92e50df0cefe1eb930be00e"
  },
  "seizoenscampagnes-huisarts": {
-  "lastmod": "2026-11-12T19:31:55+01:00",
-  "sha256": "afc5139121d178f3978802ae0f2e19666e6f74a24c9c7ea3bca29af3eb93f510"
+  "lastmod": "2026-11-20T15:50:26+01:00",
+  "sha256": "6e801f352e1659357559c8710921fa391fb830a9a53f653c064284eb677a6058"
+ },
+ "social-media-beleid-zorgpersoneel-huisartsenpraktijk": {
+  "lastmod": "2026-11-29T01:49:05+01:00",
+  "sha256": "1aa851d0a8d50d76d402f9118ef9abc6e045f1bf1886421bdc0716a26f71cf48"
  },
  "social-media-huisartsen-patienten": {
-  "lastmod": "2026-11-12T19:31:55+01:00",
-  "sha256": "da051fac7c2e06a7c504a61e0184104bb0ecbcb5c474685aab4683ac7ab7414b"
+  "lastmod": "2026-11-20T15:50:26+01:00",
+  "sha256": "431d9bc22795d41caf5d4db359a6e4f273dea1092f79f041d59c7cd34915b59d"
  },
  "software-huisartsenpraktijk-his-triage-ai-overzicht": {
-  "lastmod": "2026-11-12T19:03:56+01:00",
-  "sha256": "01a97e743ed975b410e0e0907f5ace58fa49f42911a76133524442e654e557d1"
+  "lastmod": "2026-12-16T06:54:17+01:00",
+  "sha256": "54178ef2a011129240cf9309c52aac7e18445f745aca73508ed069ac2278ba8f"
  },
  "specialiseren-huisartsenpraktijk": {
-  "lastmod": "2026-11-12T19:31:55+01:00",
-  "sha256": "ce84a8a3e0618720f675c4e1cc0c1c2f2a1147f5130e569635284ce8fca2c837"
+  "lastmod": "2026-11-20T15:50:26+01:00",
+  "sha256": "3f1b73d71ef991e215e4bc7f77b1604eabb31a4108ef83caaa48216515f00791"
  },
  "spoed-info-banner-huisartsenpraktijk-website": {
-  "lastmod": "2026-11-12T19:31:55+01:00",
-  "sha256": "8f71aee9e64fd8e5fbd8704f567a791d70544344d1bea2fb47f20e449380aca4"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "b1cc52384c6d1d37226c0c4f1f74d663fb3b7ca5f7f65d6c2357dea57208c11e"
  },
  "spoed-triage-telefoon-huisartsenpraktijk": {
-  "lastmod": "2026-11-12T19:31:55+01:00",
-  "sha256": "21840e9ef1e0e8b58cd0fc95c1bd0e87e5294c3d01a32ecaa853e11f12762e8f"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "369db52be11794c81c3f3504b273f67ec7158503f229e16c8f96ecfeec841a1b"
  },
  "telefonische-bereikbaarheid-huisarts-nieuwe-patienten": {
-  "lastmod": "2026-11-12T19:03:56+01:00",
-  "sha256": "0ee0fe404ca7ffb8b08a7aa0ba338933704a56a06d6d82986f91bfa475b7dc89"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "ae18335d543bf613161ee87bcf9acce06eea7b57d8a281378dbd60a8ef84a9db"
  },
  "telefoondruk-huisartsenpraktijk-verlagen": {
-  "lastmod": "2026-11-12T19:31:55+01:00",
-  "sha256": "eb6c6ebb85d3a5db56ba79923f9c854eb34729e51e3960ac12cbf893047516a2"
+  "lastmod": "2026-11-20T15:50:26+01:00",
+  "sha256": "8edee2fa2deb013541c8bbb513ade99584bbd187fe8693a7133647ad34719046"
  },
  "telemonitoring-platforms-huisarts-luscii-quli-mijnquarant": {
-  "lastmod": "2026-11-12T19:31:55+01:00",
-  "sha256": "529d46d71d99d8fdfa9baec935eeb6c2e4fb6439c4e075e61d2a02b7757757d6"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "328e79dae4d2d3bd3fa7aaac58c26533679b7b0b82c20629d6f7589b9770dc32"
+ },
+ "terugbelverzoeken-huisarts-bundelen-belronde": {
+  "lastmod": "2026-11-28T02:00:33+01:00",
+  "sha256": "9ffed49372b01b0b71b9d597d85b23ca5590c33fa66c29f6f1f7bfc707ae654a"
+ },
+ "toegankelijkheid-website-ouderen-huisartsenpraktijk": {
+  "lastmod": "2026-12-21T06:27:57+01:00",
+  "sha256": "3afa51cd622098934d39adfeacd76db92d8a4e5ceed7a6d6f3270cdc619718ce"
  },
  "triage-automatisering": {
   "lastmod": "2026-11-12T19:31:55+01:00",
   "sha256": "d34571fb1f818fc287b5837340f01e4eee9d46f8be0c5862e16df1ff35ac8113"
  },
  "vaccinatie-uitnodiging-huisartsenpraktijk-kanalen": {
-  "lastmod": "2026-11-12T19:31:55+01:00",
-  "sha256": "1dc280816677be15efba5c856cf665a4723c918865c78d330a747dffc628af2b"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "595e3892548b1986e4ddf1e3a788a145faf9c579417c551cfb61a79b60595fa0"
+ },
+ "vakantie-bereikbaarheid-praktijk-regelen": {
+  "lastmod": "2026-11-28T02:00:33+01:00",
+  "sha256": "22a6a456695c00addcc287fab9692528dde40f5f3fe331eb725645fa88243688"
  },
  "voice-ai-vs-voicemail-huisartsenpraktijk": {
-  "lastmod": "2026-11-12T19:31:55+01:00",
-  "sha256": "0dbdef23109ada906f221d77d12a845115a123211fcfc7f4943f3de6b7c2cd26"
+  "lastmod": "2026-11-20T15:50:26+01:00",
+  "sha256": "c97121fab4053d2acc20b5469db00675aae378f9a88ddce751be4004b1af27ba"
+ },
+ "voip-telefonie-huisartsenpraktijk-kiezen": {
+  "lastmod": "2026-12-21T06:27:57+01:00",
+  "sha256": "57f7a3492b7d2e5d4fbc12098989930bcb68a70c60e122d80d14c51be529b4c5"
+ },
+ "waarnemer-huisarts-inwerken-draaiboek": {
+  "lastmod": "2026-11-28T02:00:33+01:00",
+  "sha256": "78cf8613e7938416b2abbf502b4d69f2a8da3420d9e75efa213fed3b55d42ca8"
+ },
+ "wachtkamerscherm-koppelen-afsprakenagenda-huisarts": {
+  "lastmod": "2026-11-26T18:26:49+01:00",
+  "sha256": "5549fa9528e09300777e2e78b2ad000f0231140e91c50d84d34a20ac074afe6e"
  },
  "wat-is-chatgpt-hoe-gebruik-je-het-als-huisartsenpraktijk": {
-  "lastmod": "2026-11-12T19:31:55+01:00",
-  "sha256": "a0d054fdabb4bca4fecbd78645b4cce1493365afa83565f0ca86ae49746769b0"
+  "lastmod": "2026-11-20T15:50:26+01:00",
+  "sha256": "bbe74404a70f908e3a4433e4b578b37e698c1a21bb5e36385011efc73d7a6115"
+ },
+ "wat-patienten-googlen-voordat-ze-praktijk-bellen": {
+  "lastmod": "2026-11-29T01:49:05+01:00",
+  "sha256": "49d2eb6b6e443119f77d982957a3a2300682cffe36af0f964adc9de0b7a4e7da"
  },
  "whatsapp-chatbot-huisartsenpraktijk-avondaanvragen": {
-  "lastmod": "2026-11-12T19:03:56+01:00",
-  "sha256": "f7087f7221a503ffd3e4bce4bcc881de5d975d251e3b8830c3db42b4c424ad89"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "2a99a9338e3d0e35e1b35a8385c5c6425e0729662a27d421995b6d7d1bc4bef8"
  },
  "whatsapp-flow-huisartsenpraktijk-vraag-tot-review": {
-  "lastmod": "2026-11-12T19:03:56+01:00",
-  "sha256": "2e67b42543ba6ca84ca99a675c59a9ed3bf5faf73f6e5efb14a1bb821d49de1f"
+  "lastmod": "2026-11-15T16:03:54+01:00",
+  "sha256": "e0b57511bc848f4308bd6436ed6d780d6ce01bb03ffb0e7a3fd864b441182b3a"
+ },
+ "zorgkaartnederland-reactie-beoordeling-huisartsenpraktijk": {
+  "lastmod": "2026-12-07T02:28:13+01:00",
+  "sha256": "f214a908c072a0d5b1cbddad33197b42940d7b58ea2fbd8c745e4f64880f81d5"
  }
 }

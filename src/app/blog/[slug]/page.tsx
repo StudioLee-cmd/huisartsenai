@@ -13,6 +13,8 @@ import { scrollableWide } from '@/utils/articleHtml';
 import { postLastmod } from '@/utils/lastmod';
 import BlogScanCta from '@/components/BlogScanCta';
 import { FiArrowLeft, FiClock } from 'react-icons/fi';
+import AiLabel, { aiLabelId } from '@/components/AiLabel';
+import { isRealisticAi, labelPictures } from '@/utils/aiPicture';
 
 const SITE_URL = 'https://www.huisartsenai.nl';
 
@@ -62,6 +64,7 @@ const BlogPostPage = async ({ params }: { params: Promise<{ slug: string }> }) =
     const articleHtml = scrollableWide(await getPostHtml(slug));
     const allPosts = getAllPosts();
     const { contentHtml, recommendation } = prepareArticleEnding(post, allPosts, articleHtml, SITE_URL);
+    const heroIsAi = isRealisticAi(post.image);
     // The scan card sits before the article's second section, so a reader meets it in the first third.
     const firstH2 = contentHtml.indexOf('<h2');
     const secondH2 = firstH2 === -1 ? -1 : contentHtml.indexOf('<h2', firstH2 + 3);
@@ -118,12 +121,14 @@ const BlogPostPage = async ({ params }: { params: Promise<{ slug: string }> }) =
 
                 <div className="relative h-[200px] md:h-[400px] w-full rounded-2xl overflow-hidden mb-8 shadow-sm">
                     <Image
-                        src={post.image}
-                        alt={`${post.title} (AI-beeld)`}
-                        fill
-                        className="object-cover object-left-bottom"
-                        priority
-                    />
+                            src={post.image}
+                            alt={post.title}
+                            fill
+                            className="object-cover"
+                            priority
+                            aria-describedby={heroIsAi ? aiLabelId(post.image) : undefined}
+                        />
+                        {heroIsAi && <AiLabel id={aiLabelId(post.image)} />}
                 </div>
 
                 <div data-article-body className="max-w-3xl mx-auto" style={{ overflowWrap: 'break-word', hyphens: 'auto' }}>
@@ -157,9 +162,9 @@ const BlogPostPage = async ({ params }: { params: Promise<{ slug: string }> }) =
                         </div>
                     </div>
 
-                    <BlogContent content={contentStart} />
+                    <BlogContent content={labelPictures(contentStart)} />
                     {contentRest && <BlogScanCta slug={slug} place="midden" />}
-                    {contentRest && <BlogContent content={contentRest} />}
+                    {contentRest && <BlogContent content={labelPictures(contentRest)} />}
                     <BlogScanCta slug={slug} place="einde" />
 
                     {author && (
