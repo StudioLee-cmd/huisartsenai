@@ -2,92 +2,177 @@
 title: "Griepvaccinatie-campagne: 6-weken protocol voor 60-plus"
 slug: griepvaccinatie-campagne-huisartsenpraktijk-6-weken-protocol
 date: "2026-07-23"
-excerpt: "Elke herfst dezelfde chaos rond de griepprik? Met dit 6-weken protocol orchestreer je de campagne voor je 60-plus-groep zonder dat de telefoon overloopt."
+excerpt: "Zo zet je de griepcampagne op als vast 6-weken protocol: lijst, uitnodiging, herinnering en opvolging, met de lessen van 2026 voor je planning van 2027."
 image: "/images/blog/griepvaccinatie-campagne-huisartsenpraktijk-6-weken-protocol.jpg"
 authorSlug: "tim-van-der-lee"
-tags: ["Patiëntcommunicatie"]
+tags: ["Vaccinatie", "Planning", "Recall"]
 cluster: "automatisering"
+updated: "2026-12-28"
 ---
 
-Half september begint het weer. De vaccins zijn besteld, de prikdagen staan in de agenda, en dan komt de bekende golf: patiënten die bellen of ze dit jaar weer aan de beurt zijn, of ze al een brief hebben gehad, wanneer ze precies moeten komen. Je assistente is een halve dag per week kwijt aan dezelfde vraag, en op de prikdag zelf staat de helft er niet omdat de uitnodiging tussen de post is verdwenen. De campagne zelf is elk jaar hetzelfde; de chaos eromheen ook.
+Elk jaar rond half september begint het weer. De vaccins zijn besteld, de prikdagen staan in de agenda en dan komt de bekende golf: patiënten die bellen of ze dit jaar aan de beurt zijn, of hun brief al onderweg is en hoe laat ze precies moeten komen. Op de prikdag zelf blijft een deel van de plekken leeg, omdat de uitnodiging onder op de stapel post is beland. De prik is elk jaar dezelfde, de drukte eromheen ook.
 
-Die chaos zit niet in de vaccinatie, maar in de organisatie eromheen: wie krijgt wanneer welk bericht, via welk kanaal, en wie volgt na wie niet reageert. Dat is een communicatie- en planningsvraagstuk, en precies daar valt de meeste tijd te winnen. Hieronder lees je hoe je de hele campagne opzet als een vast 6-weken protocol dat grotendeels vanzelf loopt, zodat je praktijk de drukste weken van het jaar doorkomt zonder dat de telefoon roodgloeiend staat.
+De campagne van 2026 is net achter de rug. Dit is het moment om op te schrijven wat werkte en wat vastliep, nu het team het nog weet. Wie dat vastlegt als een vast 6-weken protocol, hoeft in de zomer van 2027 niet opnieuw te beginnen. De drukte zit namelijk niet in de vaccinatie, maar in de organisatie eromheen: wie krijgt wanneer welk bericht, via welk kanaal, en wie volgt op wie niet reageert. Dat is een vraag over communicatie en planning, en dat deel laat zich grotendeels automatiseren.
 
-> Let op: dit artikel gaat over het organiseren van de campagne, niet over de medische kant. Wie tot de doelgroep hoort en welk vaccin wordt gegeven, bepaalt de praktijk zoals altijd op basis van de landelijke richtlijn. Dit protocol automatiseert alleen de communicatie en de planning eromheen.
+Let op: dit protocol gaat over het organiseren van de campagne, niet over de medische kant. Wie tot de doelgroep hoort en welk vaccin wordt gegeven, bepaalt de praktijk op basis van de landelijke richtlijn en de criteria van het RIVM. Een patiënt die wil weten of de griepprik voor hem geschikt is, spreekt de assistente of de huisarts. Het protocol regelt alleen de berichten, de agenda en de opvolging.
 
 ## In het kort
 
-- De griepcampagne loopt vast op de communicatie, niet op de vaccinatie: de uitnodiging, de herinnering en het opvolgen van no-shows kosten de meeste handmatige tijd.
-- Zet je de campagne op als een vast protocol van zes weken, dan weet iedereen in de praktijk precies wat wanneer gebeurt en hoeft niemand het elk jaar opnieuw te bedenken.
-- De patiëntselectie voor de doelgroep komt uit je eigen systeem; de communicatie eromheen automatiseer je met een [workflow automatisering voor huisartsen](/automatisering).
-- Multi-kanaal betekent niet meer werk maar juist minder: het juiste bericht via het juiste kanaal (mail, sms of brief) haalt meer mensen in één keer binnen.
-- Zelf-inplannen en automatische herinneringen halen de bel-golf en de no-shows weg, precies in de weken dat je assistente het al druk heeft.
+- **Het knelpunt is de communicatie, niet de prik:** uitnodigen, herinneren en opvolgen kost het meeste handwerk.
+- **Een vast protocol van 6 weken** zorgt dat iedereen in het team weet wat er per week gebeurt, ook als de assistente van vorig jaar op andere dagen werkt.
+- **De doelgroep komt uit je eigen systeem.** De praktijk selecteert op basis van de RIVM-criteria; de berichten eromheen laat je lopen via [workflow automatisering voor huisartsen](/automatisering).
+- **Het NHG adviseert de uitnodiging 2 weken voor de prikdag te versturen**, met de actuele uitnodigingsbrieven.
+- **2026 liet zien dat een vaste prikdag kan schuiven:** het RIVM meldde vertraging in de levering van griepvaccins. Houd een verplaatsbericht klaar.
+- **Zelf inplannen en een sms 2 dagen vooraf** pakken de twee grootste posten aan: de belgolf en de lege plekken.
 
 ## Waarom de campagne elk jaar chaos wordt
 
-Het is niet dat huisartsenpraktijken de griepcampagne slecht organiseren. Het probleem is dat de campagne een piek is die maar één keer per jaar terugkomt, waardoor er zelden een vast draaiboek voor is. Elk najaar wordt het wiel opnieuw uitgevonden: de assistente die vorig jaar de uitnodigingen deed is misschien met verlof, de brief wordt half september nog snel aangepast, en de planning van de prikdagen loopt door elkaar met de reguliere spreekuren.
+Het ligt zelden aan de praktijk. De griepcampagne is een piek die één keer per jaar terugkomt, en daarom ligt er zelden een draaiboek klaar. Elk najaar begint het opnieuw: de assistente die vorig jaar de uitnodigingen deed, werkt nu op andere dagen. De brief wordt half september nog snel aangepast. De prikdagen schuiven door de gewone spreekuren heen.
 
-Daar komt bij dat de doelgroep voor een groot deel uit 60-plussers bestaat, en dat is precies de groep die niet altijd de mail leest of een sms mist. Stuur je alleen een brief, dan is de post traag en duur. Stuur je alleen een mail, dan bereik je een deel van je oudere patiënten niet. Het gevolg is een campagne die deels langs de doelgroep heen communiceert, en een assistente die de gaten opvult met telefoontjes.
+Daar komt de doelgroep bij. Het RIVM nodigt onder meer mensen van 60 jaar en ouder uit, en mensen met bepaalde medische risico's. Een deel van die groep leest niet elke mail en mist weleens een sms. Stuur je alleen een brief, dan is de post traag en duur. Stuur je alleen een mail, dan mis je een deel van je oudere patiënten. De gaten vult de assistente op met telefoontjes.
 
-En dan de no-shows. Iemand krijgt in september een uitnodiging voor een prikdag half oktober, legt de brief op de stapel, en vergeet het. Zonder herinnering vlak voor de dag zelf staat een deel van je geplande prikken leeg, terwijl je de vaccins wel hebt klaarliggen. Dat is verspilde tijd en soms verspild vaccin. Het patroon is elk jaar hetzelfde, en juist daarom is het zo goed te automatiseren.
+En dan de no-shows. Iemand krijgt een uitnodiging, legt de brief weg en vergeet de datum. Zonder herinnering vlak voor de dag staat een deel van de geplande plekken leeg, terwijl de vaccins klaarliggen. Dat patroon herhaalt zich elk jaar, en juist daarom laat het zich goed vastleggen.
+
+## Wat de campagne van 2026 liet zien
+
+Een vaste prikdag in 2026 was voor praktijken minder vast dan gepland. Het RIVM meldde dat de levering van griepvaccins in 2026 vertraging opliep. Had je de uitnodiging al met een harde datum verstuurd, dan betekende een verschuiving nabellen of een tweede brief. Wie per patiënt bijhield wie op welke dag stond, kon alleen die groep een nieuw bericht sturen.
+
+Drie lessen voor het team, los van de oorzaak:
+
+1. **Verstuur de uitnodiging pas als de levering bevestigd is.** Het NHG adviseert de brief 2 weken voor de vaccinatiesessie te versturen; kies de verzenddatum daarom pas als de leverdatum vaststaat.
+2. **Zet een verplaatsbericht klaar** voor mail, sms en brief, met een nieuwe link om een tijdslot te kiezen. Schuift de levering, dan verstuur je dat bericht in plaats van iedereen na te bellen.
+3. **Houd 1 reservedag in de agenda** en geef die pas vrij als hij niet nodig is.
+
+Bespreek in het eerste teamoverleg van januari wat er bij jullie misging en schrijf het in het protocol. Wat het RIVM voor het seizoen 2027 bekendmaakt, check je in de zomer opnieuw. Het draaiboek gaat uit van de gewone gang van zaken, met de uitnodiging in oktober of november.
 
 ## De campagne als 6-weken protocol
 
-Het idee is simpel: je knipt de campagne op in vaste weken, en aan elke week hangt één actie die grotendeels automatisch verloopt. Zo hoeft niemand meer te onthouden "wanneer moet de herinnering eruit?", want dat staat vast in het protocol en het systeem doet het op de dag zelf.
+Het principe: je knipt de campagne op in 6 vaste weken en aan elke week hangt één actie. Niemand hoeft te onthouden wanneer de herinnering eruit moet, want dat staat in het protocol en het systeem verstuurt hem op de dag zelf. Het team doet het werk waar een mens voor nodig is: de lijst controleren, vragen van patiënten beantwoorden en op de prikdag prikken.
 
-![Baliekalender met een prikdag omcirkeld, een smartphone met abstracte berichtenblokken en een stapel afsprakenkaarten op een balie in rustige blauwgroene tinten](/images/blog/griepvaccinatie-campagne-huisartsenpraktijk-6-weken-protocol-2.jpg)
+### De statussen die alles sturen
 
-De patiëntselectie is de basis. De doelgroep die je jaarlijks uitnodigt zit al in je systeem; de kunst is om die lijst één keer schoon te trekken en er daarna de hele communicatie op te laten draaien. Een goed ingericht [crm voor huisartsen](/crm) houdt bij wie is uitgenodigd, wie heeft gereageerd en wie nog niet, zodat je nooit iemand dubbel benadert of iemand vergeet. Die statussen zijn wat het hele protocol laat werken: elke automatische stap kijkt naar de status en handelt daarnaar. De patiëntgegevens blijven daarbij netjes binnen je eigen systeem, wat voor de AVG belangrijk is.
+De basis is een lijst met per patiënt één status. Een goed ingericht [crm voor huisartsen](/crm) houdt die bij, zodat niemand dubbel benaderd wordt en niemand tussen wal en schip valt. Elke automatische stap kijkt naar de status en handelt daarnaar.
+
+| Status | Volgende stap |
+|---|---|
+| Uitgenodigd | Herinnering na 7 dagen |
+| Ingepland | Sms 2 dagen vooraf |
+| Afgemeld | Geen berichten meer |
+| Niet verschenen | 1 bericht met nieuw moment |
+| Geweest | Team registreert in het HIS |
+
+De status geweest zet het team, niet het systeem. Wat in het dossier komt, blijft werk van de praktijk.
 
 ## Week voor week: het draaiboek
 
-**Week 6 en 5 (voorbereiding).** Trek de doelgroep-lijst uit je systeem en controleer hem. Leg de prikdagen vast in de agenda en bepaal hoeveel plekken er per dag zijn. Zet de berichtsjablonen klaar voor mail, sms en brief. Dit is het enige echte handwerk; de rest van het protocol bouwt hierop.
+Het draaiboek rekent terug vanaf de eerste vaste prikdag in week 5. Heb je 2 of 3 prikdagen, dan schuif je week 4 en 5 per prikdag mee.
 
-**Week 4 en 3 (eerste uitnodiging).** De eerste uitnodiging gaat de deur uit, via meerdere kanalen tegelijk. Wie een mailadres heeft, krijgt een mail met een directe link om zelf een tijdslot te kiezen. Wie geen mail heeft, krijgt een brief. De uitnodiging bevat één duidelijke actie: kies je moment. Hoe minder een patiënt hoeft te bedenken, hoe hoger de respons.
+### Week 1: de lijst
 
-**Week 2 (herinnering aan wie nog niet reageerde).** Nu komt de kracht van de statussen. Iedereen die al een moment heeft gekozen, krijgt niets. Iedereen die nog niet reageerde, krijgt een herinnering, bij voorkeur via een ander kanaal dan de eerste keer. Zo scheelt het al een groot deel van de telefoontjes, want de patiënt hoeft niet te bellen om te vragen of hij aan de beurt is.
+Trek de doelgroeplijst uit je HIS. De huisarts of praktijkondersteuner controleert de selectie aan de hand van de RIVM-criteria; het systeem beslist hier niets. Haal verhuisde patiënten eruit en noteer per patiënt welk kanaal bekend is: mailadres, mobiel nummer of alleen een postadres.
 
-**Week 1 (laatste reminder en no-show-preventie).** Twee dagen voor iemands gekozen prikmoment gaat er automatisch een korte herinnering uit, meestal per sms omdat die vrijwel altijd gelezen wordt. Dit ene bericht is wat het grootste deel van de no-shows wegneemt. De uitnodiging van vier weken geleden is allang vergeten; de sms van eergisteren niet.
+### Week 2: planning en berichten
 
-**De prikdag zelf.** Omdat mensen vooraf een tijdslot kozen, komt de toeloop gespreid binnen in plaats van allemaal om negen uur. Je assistente heeft een actuele lijst van wie wordt verwacht, en wie niet is verschenen valt automatisch op.
+Leg de prikdagen vast en bepaal per dag het aantal plekken per tijdvak. Zet de berichten klaar voor mail, sms en brief, op basis van de actuele uitnodigingsbrieven. Schrijf ook het telefoonscript: welke vragen de assistente kort beantwoordt en welke ze doorzet naar de huisarts.
 
-**De week erna (opvolging).** Wie niet is geweest, krijgt nog één bericht met de mogelijkheid om een nieuw moment te kiezen of aan te sluiten bij een tweede prikronde. Zo haal je de laatste groep binnen zonder dat iemand handmatig een niet-verschenen-lijst hoeft na te bellen.
+### Week 3: de uitnodiging
+
+Twee weken voor de eerste prikdag gaat de uitnodiging de deur uit, via meerdere kanalen tegelijk. Wie een mailadres heeft, krijgt een mail met een link om zelf een tijdslot te kiezen. Wie geen mail heeft, krijgt een brief met een telefoonnummer en vaste tijden om te bellen. De uitnodiging vraagt één actie: kies je moment.
+
+### Week 4: herinnering aan wie nog niet reageerde
+
+Wie al een moment koos, krijgt niets. Wie nog niet reageerde, krijgt een herinnering, liefst via een ander kanaal dan de eerste keer. Zo hoeft de patiënt niet te bellen om te vragen of hij aan de beurt is.
+
+### Week 5: sms en prikdag
+
+Twee dagen voor iemands gekozen moment gaat er een korte sms uit. De uitnodiging van 2 weken geleden is vergeten; de sms van eergisteren niet. Op de prikdag komt de toeloop gespreid binnen, omdat mensen een tijdslot kozen. De assistente heeft een actuele lijst van wie wordt verwacht, en wie niet verschijnt, valt op.
+
+### Week 6: opvolging en evaluatie
+
+Wie niet is geweest, krijgt 1 bericht met de keuze voor een nieuw moment of de tweede ronde. Daarna stopt de flow. Plan in dezelfde week een half uur evaluatie met het team en schrijf de lessen direct in het protocol voor volgend jaar.
+
+### Rekenvoorbeeld: 1.200 uitnodigingen
+
+Stel dat je 1.200 patiënten uitnodigt: 700 met een mailadres en 500 alleen per brief. Na de eerste uitnodiging kiezen 600 mensen zelf een moment. In week 4 gaat de herinnering dus naar 600 mensen, niet naar 1.200. Van die 600 hebben er 250 een mobiel nummer; zij krijgen een sms. Alleen de andere 350 krijgen een tweede brief. Elke status die al klopt, scheelt een bericht en vaak een telefoontje.
 
 ## Multi-kanaal: welk bericht via welk kanaal
 
-Het misverstand is dat multi-kanaal meer werk betekent. In de praktijk is het minder werk, omdat je in één keer meer mensen bereikt en dus minder hoeft na te bellen. De verdeling die voor de meeste praktijken werkt:
+Multi-kanaal klinkt als meer werk, maar het is minder: je bereikt in één ronde meer mensen en hoeft minder na te bellen. Een verdeling om mee te beginnen:
 
-- **Mail** voor de eerste uitnodiging bij iedereen met een mailadres, met een zelf-inplan-link. Goedkoop, direct, en het houdt de link naar het tijdslot bij de hand.
-- **Brief** voor de patiënten zonder mailadres, vaak juist het oudere deel van de doelgroep. De brief blijft nodig, maar alleen voor wie je digitaal niet bereikt.
-- **Sms** voor de herinneringen. Een sms wordt vrijwel altijd binnen enkele minuten gelezen en is daarmee het sterkste kanaal vlak voor de prikdag.
+| Bericht | Kanaal |
+|---|---|
+| Eerste uitnodiging | Mail met inplanlink |
+| Uitnodiging zonder mail | Brief |
+| Herinnering | Ander kanaal dan eerst |
+| 2 dagen vooraf | Sms |
+| Verplaatsing | Alle bekende kanalen |
 
-De precieze invulling van die eerste uitnodiging, en welk kanaal bij welke patiënt het beste werkt, hebben we uitgewerkt in een apart stuk over de [drie kanalen voor een vaccinatie-uitnodiging](/blog/vaccinatie-uitnodiging-huisartsenpraktijk-kanalen). De rode draad: laat het systeem per patiënt kiezen op basis van wat je van hem weet, in plaats van iedereen dezelfde brief te sturen.
+De brief blijft nodig, alleen voor wie je digitaal niet bereikt. Houd de tekst van sms en mail algemeen: een datum, een tijd en een link, zonder de medische reden van de uitnodiging. Hoe je de eerste uitnodiging per kanaal invult, staat uitgewerkt in het stuk over de [drie kanalen voor een vaccinatie-uitnodiging](/blog/vaccinatie-uitnodiging-huisartsenpraktijk-kanalen). De rode draad: kies per patiënt het kanaal dat je van die patiënt kent, in plaats van iedereen dezelfde brief te sturen.
 
 ## De telefoondruk en no-shows wegnemen
 
-De twee grootste kostenposten van de campagne zijn de bel-golf en de lege prikplekken, en allebei los je op met dezelfde twee ingrepen: zelf-inplannen en tijdige herinneringen. Zodra een patiënt zijn eigen moment kan kiezen via een link, verdwijnt de reden om te bellen. En zodra er twee dagen van tevoren een sms uitgaat, verdwijnt de belangrijkste reden voor een no-show.
+De twee grootste posten zijn de belgolf en de lege plekken. Beide pak je aan met zelf inplannen en tijdige herinneringen. Kan een patiënt zijn eigen moment kiezen via een link, dan hoeft hij niet te bellen om een tijd af te spreken. Gaat er 2 dagen vooraf een sms uit, dan pak je een veelvoorkomende reden om niet te komen aan: vergeten. Hoe zo'n herinneringsflow over meerdere kanalen loopt, staat in [de herinneringsflow tegen no-shows](/blog/huisartsenpraktijk-no-shows-herinnering-flow-drie-kanalen).
 
-Wat overblijft aan telefoontjes gaat vaak over uitzonderingen: iemand die toch niet kan, een vraag die om een echt gesprek vraagt. Juist in de campagneweken loopt de telefoon over, en dan helpt het als niet elk belletje bij je assistente terechtkomt. Een [ai telefonist voor huisartsen](/voice-ai) kan de eenvoudige campagnevragen opvangen en alleen doorverbinden wat er echt toe doet, zodat de piek van de griepcampagne niet meteen je hele bereikbaarheid platlegt.
+### Wat een AI-telefonist in de campagneweken wel en niet beantwoordt
 
-## Wat het de praktijk oplevert
+Wat overblijft aan telefoontjes, valt in twee soorten. Praktische vragen: wanneer is de prikdag, waar is het, kan ik mijn moment verzetten. En vragen die een mens vragen: hoort mijn moeder bij de groep, kan ik de prik halen nu ik koorts heb.
 
-Reken het eens door in uren. Een assistente die tijdens de campagne een halve dag per week minder aan uitnodigingen en belletjes kwijt is, over zes weken, is al gauw drie hele dagen. Tel daar de prikplekken bij op die niet meer leeg blijven, en de tweede ronde die je nu wél compleet krijgt. De investering in het opzetten van het protocol verdien je in het eerste seizoen terug, en in de jaren daarna staat het draaiboek er gewoon; je zet het aan en het loopt.
+Een [ai telefonist voor huisartsen](/voice-ai) kan de eerste soort beantwoorden met de informatie die de praktijk vastlegde, of een verzetverzoek klaarzetten. De tweede soort zet hij als terugbelverzoek door naar de assistente. Hij zegt nooit of iemand de prik wel of niet moet halen. En sinds 2 augustus 2026 hoort de beller aan het begin van het gesprek dat hij met een AI-systeem praat.
 
-Wat het opzetten kost hangt af van hoeveel je automatiseert en welke kanalen je gebruikt; een overzicht daarvan vind je bij de [tarieven van HuisartsenAI](/tarieven). Maar begin niet bij de prijs, begin bij de vraag: hoeveel uur van je assistente ging vorig jaar op aan een campagne die grotendeels zichzelf had kunnen versturen?
+Voorbeeld: op de dinsdag na de uitnodiging komen er 80 telefoontjes over de griepprik binnen. Daarvan gaan er 50 over tijd, plaats of verzetten, en 30 over de vraag of iemand in aanmerking komt. De 50 praktische gesprekken kan de telefonist afhandelen of klaarzetten. De 30 andere komen als terugbelverzoek bij de assistente, met naam, geboortedatum en de vraag erbij.
+
+## Planning voor het najaar van 2027
+
+Een checklist voor januari, zolang 2026 vers in het geheugen ligt:
+
+1. Schrijf de 3 vragen op die in 2026 de meeste telefoontjes gaven.
+2. Leg vast wie in 2027 eigenaar is van de lijst, de berichten en de agenda.
+3. Werk de berichtsjablonen bij, inclusief het verplaatsbericht.
+4. Zet in de agenda voor de zomer: de informatie van RIVM en NHG voor het nieuwe seizoen nalezen.
+5. Plan de reservedag nu al in en geef hem vrij als de levering bevestigd is.
+6. Laat de huisarts de teksten voor telefoon en website controleren voordat ze live gaan.
+
+Wat er voor 2027 verandert aan doelgroep of planning, is bij het schrijven nog niet bekend. Volg daarvoor het RIVM en de NHG-praktijkhandleiding, niet een oud draaiboek.
+
+## Wat je meet en wat het kost
+
+Of het protocol werkt, zie je aan 4 getallen die je zelf telt. Noteer ze voor 2026, voor zover je ze nog terugvindt, en volgend jaar opnieuw:
+
+1. Het aantal telefoontjes over de griepprik in de 2 weken na de uitnodiging.
+2. Hoeveel uitgenodigden zelf een moment kozen via de link.
+3. Het aantal lege plekken per prikdag.
+4. Hoeveel patiënten in week 6 alsnog een moment kozen.
+
+Je telefooncentrale toont meestal het aantal gesprekken per dag; de rest staat in je statuslijst. Vergelijk 2027 met 2026 en pas het protocol aan waar een getal niet beweegt.
+
+Wat het inrichten kost, bepalen twee keuzes: hoeveel kanalen je inzet en of een AI-telefonist meedraait in de campagneweken. De pakketten en wat erin zit, staan bij de [tarieven van HuisartsenAI](/tarieven). Begin niet bij de prijs, maar bij de vraag welke stap van 2026 het meeste handwerk kostte.
 
 ## Veelgestelde vragen
 
-**Vervangt dit protocol de oproep vanuit de landelijke richtlijn?**
-Nee. Wie tot de doelgroep hoort en wanneer er gevaccineerd wordt, blijft precies zoals het is; dat bepaalt de praktijk op basis van de richtlijn. Dit protocol regelt alleen de communicatie en de planning eromheen, zodat de mensen die je toch al uitnodigt sneller en completer reageren.
+### Vervangt dit protocol de landelijke oproep?
 
-**Bereik ik mijn oudere patiënten wel met digitale kanalen?**
-Deels, en daarom blijft de brief in het protocol voor iedereen zonder mailadres. Het punt is niet "alles digitaal", maar "per patiënt het kanaal dat werkt". Voor een groeiend deel van de 60-plussers werkt sms uitstekend als herinnering, ook als de eerste uitnodiging per brief ging.
+Nee. Wie tot de doelgroep hoort en wanneer er gevaccineerd wordt, volgt de landelijke richtlijn en beslist de praktijk. Het protocol regelt alleen de communicatie en de planning eromheen, zodat de mensen die je toch al uitnodigt sneller en vollediger reageren.
 
-**Is dit AVG-proof met patiëntgegevens?**
-De selectie en de statussen blijven binnen je eigen systeem; er gaat geen patiëntenlijst naar buiten. De berichten worden verstuurd op basis van de gegevens die je al beheert. Zo houd je de campagne volledig binnen de kaders die je gewend bent.
+### Bereik ik mijn oudere patiënten wel met digitale kanalen?
 
-<p class="lees-ook my-5 px-4 py-3 rounded-3 fs-6 text-dark" style="background-color: rgba(193, 255, 114, 0.18);"><strong class="text-dark">Lees ook:</strong> <a href="/blog/e-consult-inrichten-huisartsenpraktijk" class="text-dark fw-semibold">E-consult inrichten in je huisartsenpraktijk</a> →</p>
+Deels, en daarom blijft de brief in het protocol voor iedereen zonder mailadres. Het doel is niet alles digitaal, maar per patiënt het kanaal dat werkt. Een sms als herinnering kan ook als de eerste uitnodiging per brief ging.
+
+### Mag de AI-telefonist zeggen of iemand de griepprik moet halen?
+
+Nee. Die vraag gaat altijd naar de assistente of de huisarts. De telefonist beantwoordt alleen praktische vragen met tekst die de praktijk vooraf vastlegde.
+
+### Hoe ga ik om met de patiëntgegevens?
+
+Een selectie op medisch risico zegt iets over iemands gezondheid, en gezondheidsgegevens zijn volgens de Autoriteit Persoonsgegevens een bijzondere categorie persoonsgegevens. Leg met elke leverancier die de lijst of de berichten verwerkt een verwerkersovereenkomst vast, en houd de medische reden van de uitnodiging uit sms en mail.
+
+### Wat als de levering weer vertraagt?
+
+Dan stuur je alleen de groep met status ingepland het verplaatsbericht, met een nieuwe inplanlink. Wie nog niet koos, krijgt de nieuwe datum in de herinnering van week 4.
 
 ## De campagne die zichzelf verstuurt
 
-Jij zorgt voor de patiënten; het protocol zorgt dat ze op tijd en zonder gedoe binnenkomen. Wil je weten waar in jouw praktijk nu de meeste campagne-tijd weglekt? Doe de [gratis AI-scan voor huisartsen](/gratis-scan) en we laten zien welke stappen van je griepcampagne nog handmatig gaan en zich laten automatiseren.
+Jij zorgt voor de patiënten; het protocol zorgt dat ze op tijd binnenkomen. Begin in januari met de evaluatie van 2026 en zet de lessen in je 6-weken protocol voor 2027.
+
+Wil je ook weten of patiënten de informatie over prikdagen en bereikbaarheid op je website vinden voordat ze bellen? Doe de [gratis ai scan voor huisartsen](/gratis-scan): je krijgt een cijfer op vindbaarheid in Google, conversie, vindbaarheid in AI-zoekmachines en de lokale signalen op je pagina, met de belangrijkste verbeterpunten.
+
+Jij helpt patiënten, wij regelen de bereikbaarheid.
