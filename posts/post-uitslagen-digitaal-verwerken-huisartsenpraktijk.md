@@ -7,6 +7,7 @@ image: "/images/blog/post-uitslagen-digitaal-verwerken-huisartsenpraktijk.jpg"
 authorSlug: "tim-van-der-lee"
 tags: ["Administratie", "HIS"]
 cluster: "automatisering"
+updated: "2026-12-28"
 ---
 
 Om half negen ligt er al een stapel. Twaalf labuitslagen van gisteravond, vier specialistenbrieven, drie berichten van de huisartsenpost en een envelop die een patiënt gisteren aan de balie afgaf. Niemand heeft alles al gezien, en toch moet alles vandaag op de goede plek komen. Post verwerken in de praktijk staat nooit op de agenda, maar komt elke werkdag terug.
@@ -53,6 +54,8 @@ Een goede stroom werkt voor elk kanaal hetzelfde. Het verschil zit alleen in de 
 ### Stap 1: alles komt op één plek binnen
 
 Papier wordt bij binnenkomst gescand, mail met een bijlage gaat naar één documentinbox, en elektronische berichten blijven in het HIS maar verschijnen op dezelfde werklijst. Het doel is één overzicht van alles wat vandaag is binnengekomen, met de bron en het tijdstip erbij. Wie om 16:00 naar die lijst kijkt, ziet in één oogopslag wat er nog ligt.
+
+Spreek bij de [overdracht van het digitale postvak](/blog/digitaal-postvak-huisartsenpraktijk-overdracht-assistente) af wie op de vrije dag van de assistente de nieuwe administratieve berichten leest.
 
 ### Stap 2: herkennen en koppelen
 

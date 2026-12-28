@@ -258,6 +258,21 @@ export default function VoiceAIContent() {
               </motion.div>
             ))}
           </div>
+          <div className="mt-10 max-w-2xl mx-auto">
+            <h3 className="text-xl font-bold mb-3">Praktijkvoorbeeld: een afspraak verzetten</h3>
+            <p className="text-foreground-accent">
+              Om 8.15 uur belt een patiënt die de afspraak van morgen wil verzetten.
+              De AI-telefonist stelt zich voor en vraagt op welk nummer de assistente kan terugbellen.
+              De patiënt hoort dat de assistente tussen 10 en 11 uur terugbelt.
+              Ze ziet het verzoek met het nummer en het tijdvak op haar terugbellijst.
+              Tijdens de belronde kijkt ze samen met de patiënt naar een nieuw moment.
+            </p>
+            <p className="mt-3">
+              <Link href="/blog/terugbelverzoeken-huisarts-bundelen-belronde" className="underline underline-offset-4">
+                Terugbelverzoeken bundelen
+              </Link>
+            </p>
+          </div>
         </div>
       
           <motion.div

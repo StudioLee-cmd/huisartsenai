@@ -7,7 +7,7 @@ image: "/images/blog/digitale-doktersassistent-wat-het-wel-en-niet-doet.jpg"
 authorSlug: "tim-van-der-lee"
 tags: ["Automatisering"]
 cluster: "automatisering"
-updated: "2026-12-21"
+updated: "2026-12-28"
 ---
 
 Maandagochtend, 08:02. De praktijklijn staat open, er hangen 9 bellers in de wacht en de assistente aan de balie heeft net haar 1e gesprek over een herhaalrecept afgerond. Het 2e gaat over de openingstijden met Pasen, het 3e over een adreswijziging. Pas het 4e gesprek vraagt echt haar kennis. In het overleg die middag valt de term die je de laatste tijd steeds vaker hoort: een digitale doktersassistent. Kan zo'n systeem niet een deel van dit werk overnemen?
@@ -53,6 +53,8 @@ Een groot deel van de gesprekken aan de praktijklijn gaat niet over zorg, maar o
 | Herhaalreceptverzoek | Neemt het verzoek aan en zet het klaar; keurt niets goed | Op de plek waar het team recepten al controleert |
 | Terugbelverzoek | Noteert naam, controlegegeven, nummer en de reden in de woorden van de patiënt | Op 1 terugbellijst, met tijdstip |
 | Administratief | Adreswijziging, vraag over inschrijving, formulier ophalen | Bij wie dat nu ook doet |
+
+Bied je ook [beeldbellen in je huisartsenpraktijk](/blog/beeldbellen-inrichten-huisartsenpraktijk) aan, geef de assistente dan een apart afspraaktype voor het beeldconsult.
 
 Plant de praktijk bepaalde plekken in voor zelf boeken, dan kan de assistent die direct aanbieden. Zo niet, dan zet hij het verzoek klaar en belt de assistente terug met alle informatie voor zich.
 

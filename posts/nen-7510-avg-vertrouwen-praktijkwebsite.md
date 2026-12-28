@@ -7,7 +7,7 @@ image: "/images/blog/nen-7510-avg-vertrouwen-praktijkwebsite.jpg"
 authorSlug: "tim-van-der-lee"
 tags: ["AVG", "Vertrouwen"]
 cluster: "website"
-updated: "2026-12-21"
+updated: "2026-12-28"
 ---
 
 Een patiënt vult op je website een formulier in voor een herhaalrecept. Hij typt zijn naam, zijn geboortedatum en de naam van zijn medicijn. Op dat moment vertrouwt hij je iets toe wat hij liever niet op straat ziet liggen. Vraagt hij zich af waar die gegevens heen gaan, dan zoekt hij op je site naar een antwoord. Vindt hij er alleen een slotje in de adresbalk en een privacyverklaring van negen pagina's, dan belt hij liever. Of hij vult het formulier in met een ongemakkelijk gevoel.
@@ -65,6 +65,8 @@ Loop je site eens na met de vraag: waar laat een patiënt iets van zichzelf acht
 ### Formulieren voor recepten en terugbellen
 
 De meest gevoelige plek, omdat er medicatie of een vraag in staat. Hoe je een intakeformulier zorgvuldig opzet, lees je in ons stuk over [online patiëntintake](/blog/patient-intake-online-huisarts).
+
+Bij een [patiëntenstop](/blog/patientenstop-huisartsenpraktijk-communiceren) kun je al vóór het inschrijfformulier uitleggen wie zich nog kan aanmelden, zodat anderen geen gegevens hoeven in te vullen.
 
 ### De chatbot
 

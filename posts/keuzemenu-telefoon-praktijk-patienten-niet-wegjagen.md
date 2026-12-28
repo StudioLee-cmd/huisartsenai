@@ -7,7 +7,7 @@ image: "/images/blog/keuzemenu-telefoon-praktijk-patienten-niet-wegjagen.jpg"
 authorSlug: "tim-van-der-lee"
 tags: ["Telefoon", "Spoed"]
 cluster: "voice-ai"
-updated: "2026-12-21"
+updated: "2026-12-28"
 ---
 
 Bel je eigen praktijk eens op vanaf je mobiel, op een dinsdagochtend om half negen. Tel hoe lang het duurt voordat je de eerste keuze hoort, en hoeveel keuzes er volgen. Bij veel praktijken is dat een welkomsttekst van twintig seconden, een mededeling over de griepprik, en daarna zes opties waarvan de patiënt er pas bij de vijfde zeker weet dat het de goede is. Het keuzemenu van de telefoon in je praktijk is vaak het eerste wat een patiënt van je hoort, en tegelijk het stuk dat het minst vaak wordt herschreven.
@@ -102,6 +102,8 @@ Een goed menu is maar de helft. Achter elke toets zit een route, en die route be
 1. **Wie neemt op?** Een vaste collega, een groep, of iedereen die vrij is?
 2. **Wat als niemand vrij is?** Wachtrij, terugbelverzoek of een telefonist die de vraag uitvraagt?
 3. **Waar wordt het vastgelegd?** Een terugbelverzoek dat op een geeltje belandt, raakt zoek.
+
+Komt de beller na een toets bij een AI-telefonist uit, test dan ook [de eerste zin van de telefonist](/blog/ai-verordening-huisartsenpraktijk-ai-telefonist-chatbot) op die route.
 
 Voor de keuze recepten kan de route bijvoorbeeld zijn: een korte uitleg dat een herhaalrecept online sneller gaat, en daarna de optie om alsnog de aanvraag telefonisch te doen. Met [automatische opvolging](/automatisering) zorg je dat een terugbelverzoek uit de wachtrij meteen in het overzicht van de assistente staat, met nummer en tijdstip.
 

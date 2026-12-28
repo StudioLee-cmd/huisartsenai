@@ -15,7 +15,7 @@ const STATIC_LASTMOD_BY_ROUTE: Record<string, string> = {
     '/tarieven': '2026-08-14',
     '/gratis-website': '2026-07-25',
     '/chatbot': '2026-07-25',
-    '/voice-ai': '2026-07-25',
+    '/voice-ai': '2026-12-28',
     '/seo': '2026-07-25',
     '/reviews': '2026-07-25',
     '/social-media': '2026-07-25',
@@ -26,7 +26,7 @@ const STATIC_LASTMOD_BY_ROUTE: Record<string, string> = {
     '/crm': '2026-07-25',
     '/free-trial': '2026-08-12',
 }
-const STATIC_LASTMOD_FALLBACK = '2026-08-14'
+const STATIC_LASTMOD_FALLBACK = '2026-12-28'
 const STATIC_LASTMOD = new Date(`${STATIC_LASTMOD_FALLBACK}T00:00:00Z`)
 const staticLastmod = (route: string): Date =>
     new Date(`${STATIC_LASTMOD_BY_ROUTE[route] ?? STATIC_LASTMOD_FALLBACK}T00:00:00Z`)
