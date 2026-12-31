@@ -2,111 +2,183 @@
 title: "AI telefonist trainen: medicijnnamen en terugbelverzoeken"
 slug: ai-telefonist-trainen-huisartsenpraktijk-medicijnnamen
 date: "2026-07-27"
-excerpt: "Een AI telefonist is pas bruikbaar als hij medicijnnamen en patiëntnamen foutloos vastlegt. Welke data je praktijk nodig heeft, en de rollout in vier weken."
+excerpt: "Zo richt je een AI-telefonist in op medicijnnamen en terugbelverzoeken: woordenlijst, verplicht teruglezen en een mens die elk verzoek nakijkt."
 image: "/images/blog/ai-telefonist-trainen-huisartsenpraktijk-medicijnnamen.jpg"
 authorSlug: "tim-van-der-lee"
-tags: ["Voice AI", "AVG"]
+tags: ["Voice AI", "Herhaalrecept"]
 cluster: "voice-ai"
+updated: "2027-01-01"
 ---
 
-Een patiënt belt op maandagochtend voor een herhaalrecept en noemt zijn middel. Amlodipine en amitriptyline zijn twee volstrekt verschillende medicijnen, maar door de telefoon, met een verkoudheid en een beetje ruis op de lijn, schelen ze een paar klanken. Als het systeem daar zelf een keuze in maakt, ligt er een verkeerd verzoek op de goedkeurstapel van de arts.
+Stel: een patiënt belt op maandagochtend voor een herhaalrecept en noemt het middel, amlodipine. Door de telefoon, met een verkoudheid en wat ruis op de lijn, scheelt dat maar een paar klanken met amitriptyline, een heel ander middel. Kiest het systeem daar zelf een van de twee, dan ligt er een verkeerd verzoek op de stapel van de huisarts.
 
-Dat is precies de reden waarom "de AI is getraind op huisartsenpraktijken" een lege belofte is. De vraag is niet of hij vriendelijk klinkt. De vraag is of hij de woorden die in jouw praktijk voorbijkomen correct vastlegt, en of hij het toegeeft wanneer hij iets niet zeker weet. Een [ai telefonist voor huisartsen](/voice-ai) verdient dus voorwerk, en dat voorwerk is minder dan je denkt.
+Daarom is "de AI is getraind op huisartsenpraktijken" een lege belofte. De vraag is niet of de telefonist vriendelijk klinkt. De vraag is of hij de woorden die in jouw praktijk voorbijkomen goed vastlegt, en of hij het zegt wanneer hij iets niet zeker weet. Een [ai telefonist voor huisartsen](/voice-ai) vraagt dus voorwerk van de praktijk. Dat voorwerk is te overzien: 4 bronnen die je al hebt, 1 woordenlijst, 3 vaste terugkoppelingen en een terugbelverzoek dat altijd door een mens wordt nagekeken.
 
-Hieronder staat welke data je praktijk daarvoor nodig heeft, welke woordenlijst alleen jij kunt maken, en hoe je het in vier weken invoert zonder dat je patiënten proefkonijn zijn.
+Eén afspraak staat vooraf vast. De telefonist schrijft op wat de patiënt zegt en leest het terug. Hij schrijft geen recept voor, kiest geen middel of sterkte en beoordeelt niet of een verzoek verantwoord is. Dat blijft het werk van de assistente en de huisarts, net als nu.
+
+## In het kort
+
+- **Vastleggen, niet beoordelen:** de telefonist noteert en bevestigt; de assistente en de huisarts beslissen.
+- **Trainen betekent hier inrichten:** een woordenlijst, je praktijkinformatie en vaste gespreksregels. Geen patiëntgegevens in een openbare chatbot.
+- **4 bronnen heb je al:** praktijkinformatie, de 15 vragen die je assistente het vaakst beantwoordt, je agendaregels en je terugbelprotocol.
+- **3 terugkoppelingen zijn verplicht:** naam en geboortedatum, medicijn en sterkte letterlijk, en de apotheek.
+- **Twijfel wordt zichtbaar:** een onzeker verstaan medicijn gaat gemarkeerd naar een mens.
+- **Sinds 2 augustus 2026** hoort de beller vanaf het begin van het gesprek dat hij met een AI-systeem praat.
 
 ## Eerst de grens: vastleggen is niet beoordelen
 
-De belangrijkste instelling is geen technische, maar een afspraak. De telefonist neemt aan, vraagt uit, legt vast en bevestigt. Het beoordelen blijft bij je assistente en je arts. Dat geldt voor de urgentie van een klacht, voor de vraag of een herhaalrecept verantwoord is, en voor alles wat daarna komt.
+De belangrijkste instelling is geen technische, maar een afspraak. De telefonist neemt aan, vraagt uit, legt vast en bevestigt. Het beoordelen blijft bij je assistente en je huisarts: de urgentie van een klacht, de vraag of een herhaalrecept kan en alles wat daarna komt.
 
-Die grens is ook precies wat de serieuze aanbieders in de Nederlandse markt zelf hanteren: de urgentiebepaling blijft bij de praktijk, en een receptverzoek gaat als gestructureerde samenvatting naar de praktijk ter goedkeuring. Hoe je de scheiding tussen spoed en routine aan de telefoon inricht, staat uitgewerkt in ons artikel over [het schiften van spoed en routine aan de praktijktelefoon](/blog/spoed-triage-telefoon-huisartsenpraktijk). Dit artikel gaat over de laag eronder: of wat er wordt vastgelegd ook klopt.
+Voor medicijnnamen komt die afspraak neer op 3 regels in de gespreksinstructie:
 
-De verwachtingen kloppen daarmee ook beter. De LHV zette de [verwachtingen rond AI in de huisartsenpraktijk](https://www.lhv.nl/wp-content/uploads/2024/12/AI-in-de-huisartsenpraktijk-DD2406_08-11.pdf) op een rij, en de winst zit vooral in de ondersteunende taken zoals telefonie en administratie. Niet in het consult zelf. Wie een lichtere spreekuuragenda verwacht, meet straks het verkeerde.
+1. **Hij vult niets aan.** De telefonist noemt geen middel dat de patiënt niet zelf noemde en stelt geen alternatief voor.
+2. **Hij geeft geen informatie over het middel.** Een vraag over werking, bijwerkingen of innemen wordt een terugbelverzoek voor de assistente.
+3. **Een verzoek is geen toezegging.** De patiënt hoort "Ik zet je verzoek klaar voor de praktijk", niet dat het recept klaarstaat.
+
+Hoe je spoed en routine aan de telefoon uit elkaar houdt, staat in ons artikel over [het schiften van spoed en routine aan de praktijktelefoon](/blog/spoed-triage-telefoon-huisartsenpraktijk). Hier gaat het om de laag eronder: of wat er wordt vastgelegd ook klopt.
+
+### Wat trainen hier betekent
+
+Bij een telefonist voor de praktijk betekent trainen: inrichten. Je geeft het systeem een woordenlijst, je praktijkinformatie in de woorden van je assistente en vaste gespreksregels. Je leert het geen geneeskunde en je voert het geen dossiers.
+
+Let wel op waar die woordenlijst ontstaat. De Autoriteit Persoonsgegevens waarschuwt dat het gebruik van AI-chatbots tot datalekken kan leiden, en noemt een medewerker van een huisartsenpraktijk die medische gegevens van patiënten in een chatbot invoerde, tegen de afspraken met de werkgever in. Maak de lijst dus met middelen en uitspraken, zonder namen of gegevens van patiënten, en zet hem alleen in de omgeving die je met je leverancier hebt afgesproken.
 
 ## De vier bronnen die je praktijk al heeft
 
-Je hebt geen dataset nodig. Je hebt vier dingen nodig die al bestaan.
+Je hebt geen dataset nodig. Je hebt 4 dingen nodig die al bestaan.
 
-**1. Je praktijkinformatie, exact zoals je hem aan de telefoon geeft.** Openingstijden, spreekuurindeling, hoe het werkt met de huisartsenpost buiten kantooruren, welke apotheken je gebruikt, waar patiënten parkeren. Niet de tekst van je website, maar de manier waarop je assistente het zegt.
+1. **Je praktijkinformatie, zoals je assistente hem uitspreekt.** Openingstijden, spreekuurindeling, de huisartsenpost buiten kantooruren, de apotheken in de buurt en waar patiënten parkeren. Niet de tekst van je website, maar de manier waarop het aan de telefoon klinkt.
+2. **De 15 vragen die je assistente het vaakst beantwoordt.** Turf een week lang wat er binnenkomt. Uitslag, herhaalrecept, afspraak maken, afspraak verzetten, verwijzing en de vraag of iets vandaag nog kan, komen vrijwel zeker terug.
+3. **Je agendaregels.** Welke afspraaktypen er zijn, hoe lang ze duren, hoeveel plekken je vrijhoudt voor dezelfde dag en wie wat mag inplannen. Zonder deze laag boekt een systeem afspraken die op papier passen en in de praktijk vastlopen.
+4. **Je terugbelprotocol.** Wat er in een terugbelverzoek moet staan en binnen welke termijn er wordt teruggebeld. Dit is de belangrijkste van de 4, want veel van wat de telefonist oplevert, is geen afspraak maar een verzoek dat een mens afmaakt.
 
-**2. De vijftien vragen die je assistente het vaakst herhaalt.** Schrijf een week lang turven wat er binnenkomt. In vrijwel elke praktijk zit het gros van het belverkeer in een handvol vragen: uitslag, herhaalrecept, afspraak maken, afspraak verzetten, verwijzing, en de vraag of iets nog vandaag kan.
-
-**3. Je agenda-regels.** Welke afspraaktypen bestaan er, hoe lang duren ze, hoeveel plekken houd je vrij voor dezelfde dag, en wie mag wat inplannen. Zonder deze laag boekt een systeem afspraken die op papier passen en in de praktijk vastlopen.
-
-**4. Je terugbelprotocol.** Wat er in een terugbelverzoek moet staan voordat het bruikbaar is, en binnen welke termijn er wordt teruggebeld. Dit is het belangrijkste van de vier, want het overgrote deel van wat de telefonist oplevert is geen afspraak maar een verzoek dat een mens afmaakt.
-
-Bij elkaar kost dit een dagdeel. De tijd zit niet in het verzamelen maar in het besluiten: welke gesprekken wil je dat hij zelfstandig afhandelt, en welke gaan altijd naar een mens.
+Bij elkaar kost dit een dagdeel. De tijd zit niet in het verzamelen, maar in het besluiten: welke gesprekken handelt de telefonist zelf af, en welke gaan altijd naar een mens.
 
 ## De woordenlijst die alleen jouw praktijk kan maken
 
-Dit is de laag die geen enkele leverancier kant-en-klaar levert, omdat hij afhangt van je patiëntenpopulatie, je wijk en je formularium. Reken op een uur, samen met je assistente.
+Dit is de laag die geen leverancier kant-en-klaar levert, omdat hij afhangt van je patiënten, je wijk en de middelen die bij jou vaak herhaald worden. Reken op een uur, samen met je assistente.
 
-| Categorie | Wat erin hoort | Waarom het anders misgaat |
-|---|---|---|
-| Medicijnnamen | de middelen die in jouw praktijk het vaakst herhaald worden, merknaam en stofnaam | namen die op elkaar lijken worden fonetisch verkeerd gegokt |
-| Doseringen | de schrijfwijze die jij wilt zien, inclusief eenheden | gesproken getallen en eenheden lopen makkelijk door elkaar |
-| Apotheken | alle apotheken in je verzorgingsgebied, met hun spreektaalnaam | een verkeerde apotheek betekent een tweede belronde |
-| Klachten in spreektaal | hoe patiënten hun klacht zelf benoemen, inclusief dialect | spreektaal staat niet in een standaardmodel |
-| Namen van de praktijk en artsen | inclusief de manier waarop patiënten ze verkeerd uitspreken | de beller hoort meteen of dit een echte lijn is |
-| Straten, wijken en plaatsen | het hele verzorgingsgebied, ook de kleine kernen | een verkeerd verstaan adres kost een terugbelactie |
+| Categorie | Wat erin hoort |
+|---|---|
+| Medicijnnamen | Stofnaam en merknaam |
+| Sterktes | Jouw schrijfwijze, met eenheid |
+| Apotheken | Officiële en spreektaalnaam |
+| Klachtwoorden | Woorden die naar een mens gaan |
+| Praktijk en artsen | Ook de verkeerde uitspraak |
+| Straten en kernen | Het hele verzorgingsgebied |
 
-![Handgeschreven woordenlijst met medicijnnamen naast een telefoon op de balie van een huisartsenpraktijk](/images/blog/ai-telefonist-trainen-huisartsenpraktijk-medicijnnamen-2.jpg)
+Waarom elke regel telt:
 
-Zet bij de woorden die het vaakst misgaan ook de fonetische variant. Een systeem dat weet hoe patiënten een middel in de praktijk uitspreken, maakt die fout één keer.
+- Medicijnnamen die op elkaar lijken, worden fonetisch verkeerd gegokt.
+- Gesproken getallen en eenheden lopen door elkaar: vijftien en vijftig, milligram en microgram.
+- Een verkeerde apotheek betekent een tweede belronde, voor de patiënt en voor jou.
+- Klachtwoorden staan er niet om te beoordelen, maar om te herkennen dat een gesprek naar de assistente moet.
+- Een beller die de naam van de eigen huisarts goed hoort terugkomen, weet dat het de juiste praktijk is.
+
+### Voorbeeld: een middel met drie uitspraken
+
+Neem de 50 middelen die in jouw praktijk het vaakst herhaald worden. Stel dat patiënten er een op 3 manieren noemen: "amlodipine", "amlodipien" en "de amlo". Zet alle 3 in de lijst, met de juiste schrijfwijze erachter. Hoort het systeem een bekende variant, dan noteert het de juiste naam en leest die terug. Hoort het iets wat er niet in staat, dan markeert het de naam als onzeker. Zet elke uitspraak die bij het nalezen opvalt erbij, zodat het systeem diezelfde uitspraak de volgende keer als bekende variant herkent.
 
 ## Drie terugkoppelingen die altijd verplicht zijn
 
-Een woordenlijst verkleint de kans op een fout. Bevestiging haalt hem eruit. Zet daarom drie momenten hard in de gespreksflow, ongeacht hoe goed het systeem klinkt.
+![Drie terugkoppelingen die altijd verplicht zijn](/images/blog/ai-telefonist-trainen-huisartsenpraktijk-medicijnnamen-2.jpg)
 
-**Naam en geboortedatum, altijd teruglezen.** Twee patiënten met dezelfde achternaam is in elke praktijk regel, geen uitzondering. De geboortedatum is de controle.
 
-**Medicijn en dosering letterlijk herhalen, en laten bevestigen.** Niet samengevat, maar terug zoals het is opgegeven. Twijfelt de patiënt, dan noteert het systeem de twijfel en gaat het verzoek als onzeker naar de assistente. Een gemarkeerde onzekerheid kost tien seconden. Een stille aanname kost veel meer.
+Een woordenlijst verkleint de kans op een fout. Bevestiging haalt hem eruit. Zet daarom 3 momenten vast in de gespreksflow, hoe goed het systeem ook klinkt.
 
-**De apotheek van voorkeur benoemen.** Kort, en met de naam zoals patiënten hem gebruiken.
+1. **Naam en geboortedatum, altijd teruglezen.** Twee patiënten met dezelfde achternaam is in elke praktijk regel, geen uitzondering. De geboortedatum is de controle.
+2. **Medicijn en sterkte letterlijk herhalen en laten bevestigen.** Niet samengevat, maar terug zoals het is opgegeven. Vraag de patiënt de sterkte voor te lezen van het etiket van de apotheek.
+3. **De apotheek van voorkeur benoemen.** Kort, en met de naam zoals patiënten hem gebruiken.
 
-Het principe erachter geldt breder: een [voice ai voor huisartsen](/voice-ai) hoort zichtbaar te maken wat hij niet zeker weet. Een systeem dat alles met dezelfde stelligheid noteert, verplaatst de controlelast naar je assistente en levert dus niets op.
+### Voorbeeld van het teruglezen
+
+- Telefonist: "Ik heb genoteerd: amlodipine. Wil je de sterkte voorlezen zoals die op het etiket van de apotheek staat?"
+- Patiënt: "Vijf milligram."
+- Telefonist: "Ik lees het terug: amlodipine, 5 milligram, op te halen bij de apotheek aan het Marktplein. Klopt dat?"
+
+Twijfelt de patiënt, of zegt die "denk ik", dan noteert het systeem die twijfel en gaat het verzoek gemarkeerd als onzeker naar de assistente. Het principe geldt breder: een [voice ai voor huisartsen](/voice-ai) hoort zichtbaar te maken wat hij niet zeker weet. Een systeem dat alles met dezelfde stelligheid noteert, verschuift de controle naar je assistente zonder dat zij het ziet.
+
+## Het terugbelverzoek: wat erin staat en wie het nakijkt
+
+Het terugbelverzoek is wat de telefonist overdraagt. Is het onvolledig, dan moet de assistente alsnog terugbellen om het uit te vragen. Leg daarom vast welke velden er altijd in staan.
+
+### De 7 velden van een bruikbaar verzoek
+
+1. Naam en geboortedatum, teruggelezen
+2. Terugbelnummer, teruggelezen
+3. Het onderwerp in 1 zin, in de woorden van de patiënt
+4. Medicijn en sterkte, zoals de patiënt ze bevestigde
+5. De apotheek van voorkeur
+6. Per veld een markering: bevestigd of onzeker
+7. Wat de patiënt is verteld, bijvoorbeeld wanneer de praktijk terugbelt
+
+### Wie leest wat na
+
+- **De assistente** leest elk verzoek voordat er iets mee gebeurt in het HIS. Een gemarkeerd veld controleert zij bij de patiënt of in het dossier.
+- **De huisarts** beoordeelt het herhaalrecept zoals altijd. Dat het verzoek via de telefonist binnenkwam, verandert daar niets aan.
+- **De praktijkmanager** bekijkt 1 keer per week alle onzekere markeringen en de correcties van de assistente, en vult de woordenlijst aan.
 
 ## In vier weken invoeren
 
-Begin niet op een maandagochtend en niet in het griepseizoen. Dit ritme houdt de risico's klein.
+Begin niet op een maandagochtend en niet midden in een drukke periode. Dit ritme houdt de risico's klein:
 
-| Week | Wat de telefonist doet | Wat de praktijk doet |
+| Week | Telefonist | Praktijk |
 |---|---|---|
-| 1 | Alleen buiten openingstijden, met verwijzing naar de huisartsenpost bij spoed | Elke samenvatting nalezen, woordenlijst aanvullen |
-| 2 | Ook tijdens de lunchpauze en na sluitingstijd | Corrigeren wat verkeerd wordt uitgevraagd, terugbelprotocol bijstellen |
-| 3 | Overloop tijdens de ochtendpiek, als alle lijnen bezet zijn | Steekproef van tien gesprekken per dag |
-| 4 | Vaste eerste lijn, met doorschakeling naar de assistente | Alleen nog de gemarkeerde onzekerheden bekijken |
+| 1 | Buiten openingstijden | Elke samenvatting nalezen |
+| 2 | Ook lunch en na sluiting | Woordenlijst bijwerken |
+| 3 | Overloop bij ochtendpiek | 10 gesprekken per dag checken |
+| 4 | Eerste lijn, doorschakelen | Onzekerheden en steekproef |
 
-Meet in week 4 twee dingen: hoeveel gesprekken zonder menselijke correctie zijn afgehandeld, en hoeveel verzoeken als onzeker zijn gemarkeerd. Dat tweede getal hoort niet nul te zijn. Nul betekent meestal dat het systeem te stellig is afgesteld, niet dat het perfect luistert.
+In week 1 verwijst de begroeting bij spoed naar de huisartsenpost, net als je avondbandje nu. Overdag houd je de spoedlijn buiten de telefonist, zodat een beller met spoed altijd direct een mens spreekt. Ook vanaf week 4 leest de assistente elk verzoek; wat afneemt, is alleen de extra controle op de transcriptie.
+
+Meet in week 4 twee dingen: hoeveel verzoeken de assistente moest corrigeren en hoeveel als onzeker zijn gemarkeerd. Dat tweede getal hoort niet nul te zijn. Nul betekent meestal dat het systeem te stellig is afgesteld, niet dat het foutloos luistert.
+
+### Rekenvoorbeeld: de derde week
+
+Stel dat er in de derde week 200 verzoeken binnenkomen. Daarvan zijn er 14 als onzeker gemarkeerd. Bij 3 andere verzoeken moest de assistente toch een medicijnnaam corrigeren, terwijl het systeem zeker leek. Die 3 zijn de belangrijkste van de week: daar was het systeem stellig en had het ongelijk. Zet die namen met de gehoorde uitspraak in de lijst en controleer de week erna of de fout terugkomt.
 
 ## Wat je rond het gesprek zelf vastlegt
 
-Telefoongesprekken in een huisartsenpraktijk gaan over gezondheid, en dat zijn bijzondere persoonsgegevens. Drie dingen horen daarom vooraf geregeld te zijn: een verwerkersovereenkomst met je leverancier, duidelijkheid over waar de gespreksdata wordt verwerkt en bewaard, en een bewaartermijn die niet langer is dan nodig. Wil je gesprekken opnemen om het systeem bij te sturen, meld dat dan aan het begin van het gesprek. Bespreek dit met de partij die je kiest voordat je live gaat, niet erna.
+Drie zaken regel je voordat de telefonist live gaat, niet erna.
+
+**Melding dat het om AI gaat.** Sinds 2 augustus 2026 geldt artikel 50 van de AI-verordening: wie rechtstreeks met een AI-systeem praat, moet dat vanaf het begin van het gesprek weten, tenzij het vanzelf duidelijk is. De verordening legt die ontwerpplicht bij de aanbieder van het systeem. Spreek met je leverancier af dat de eerste zin van de begroeting het meldt, bijvoorbeeld: "Je spreekt met de digitale assistent van de praktijk, een AI-systeem." Dit is geen juridisch advies; laat vragen over jouw rol toetsen.
+
+**Een mens binnen bereik.** De Autoriteit Persoonsgegevens en de ACM riepen op 2 oktober 2025 organisaties op om in de klantenservice een medewerker beschikbaar te houden, duidelijk te zijn over het gebruik van AI en juiste antwoorden te geven. Voor de praktijklijn betekent dat: wie vraagt om de assistente, wordt doorverbonden of krijgt een terugbelverzoek.
+
+**Gegevens en opnames.** Een medicijnnaam in een terugbelverzoek zegt iets over iemands gezondheid, en gezondheidsgegevens zijn volgens de Autoriteit Persoonsgegevens een bijzondere categorie persoonsgegevens. Leg een verwerkersovereenkomst vast, vraag waar de gespreksdata wordt verwerkt en bewaard, en spreek een bewaartermijn af die niet langer is dan nodig. Wil je gesprekken opnemen om het systeem bij te sturen, meld dat dan aan het begin van het gesprek.
 
 ## Wat er na het gesprek gebeurt
 
-Een goed vastgelegd terugbelverzoek is pas de helft. De andere helft is de opvolging: de bevestiging naar de patiënt, het verzoek dat bij de juiste persoon terechtkomt, de herinnering voor de afspraak. Juist die categorie telefoontjes, mensen die bellen om te vragen of hun verzoek is aangekomen, verdwijnt zodra de bevestiging automatisch gaat. Hoe je [klantcommunicatie automatiseert als huisarts](/automatisering) bepaalt of de winst aan de telefoon ook echt in de praktijk landt.
+Een goed vastgelegd terugbelverzoek is pas de helft. De andere helft is de opvolging: de bevestiging naar de patiënt, het verzoek dat bij de juiste persoon terechtkomt en het bericht zodra de praktijk het heeft afgehandeld. Juist de telefoontjes van mensen die vragen of hun verzoek is aangekomen, nemen af als de bevestiging automatisch gaat. Hoe je [klantcommunicatie automatiseert als huisarts](/automatisering), bepaalt of de winst aan de telefoon ook in de praktijk landt.
 
-Wil je eerst weten hoe een praktijk de chatkant vult met eigen informatie, dan is [het voeden van een praktijk-chatbot met eigen bronnen](/blog/ai-chatbot-trainen-huisartsenpraktijk-data) de tekstversie van hetzelfde verhaal. Aan de telefoon komt de spraaklaag erbij.
+Wil je eerst zien hoe een praktijk de chatkant vult met eigen informatie, dan is [het voeden van een praktijk-chatbot met eigen bronnen](/blog/ai-chatbot-trainen-huisartsenpraktijk-data) de tekstversie van hetzelfde verhaal. Aan de telefoon komt de spraaklaag erbij, en daarmee het teruglezen.
 
 ## Veelgestelde vragen
 
-**Hoe lang duurt het voordat dit bruikbaar is?**
-Met de vier bronnen hierboven staat de eerste versie in enkele dagen. Betrouwbaar op je eigen patiëntenpopulatie ben je na ongeveer vier weken meeluisteren en bijsturen.
+### Hoe lang duurt het voordat dit bruikbaar is?
 
-**Moet ik gesprekken laten opnemen?**
+Met de 4 bronnen staat de eerste versie in enkele dagen. Na ongeveer 4 weken meekijken en bijsturen weet je hoe vaak de assistente nog moet corrigeren en welke namen nog in de lijst ontbreken.
+
+### Moet ik gesprekken laten opnemen?
+
 Dat hoeft niet voor de inrichting zelf. Opnames helpen bij het bijsturen. Kies je ervoor, meld het dan aan het begin van het gesprek en leg de bewaartermijn vast.
 
-**Wat gebeurt er als een middel toch verkeerd wordt verstaan?**
-Bij een goede inrichting wordt het verzoek als onzeker gemarkeerd en gaat het naar een mens. Daarnaast voeg je het woord toe aan de lijst, inclusief hoe de patiënt het uitsprak.
+### Wat gebeurt er als een middel toch verkeerd wordt verstaan?
 
-**Merken patiënten dat ze een AI aan de lijn hebben?**
-Vaak wel. In de praktijk weegt zwaarder dat er direct wordt opgenomen en dat het verzoek klopt. Een [ai telefoonbeantwoorder voor huisartsen](/voice-ai) die netjes bevestigt, wordt beter beoordeeld dan een wachtrij.
+Bij een goede inrichting wordt het verzoek als onzeker gemarkeerd en controleert de assistente het. Wordt een fout pas bij het nalezen ontdekt, dan voeg je het woord met de gehoorde uitspraak toe aan de lijst.
 
-<p class="lees-ook my-5 px-4 py-3 rounded-3 fs-6 text-dark" style="background-color: rgba(193, 255, 114, 0.18);"><strong class="text-dark">Lees ook:</strong> <a href="/blog/avondbandje-huisartsenpost-kosten-uitleggen" class="text-dark fw-semibold">Wat je avondbandje moet zeggen over de huisartsenpost</a> →</p>
+### Mag de telefonist zeggen of een herhaalrecept doorgaat?
+
+Nee. Hij bevestigt alleen dat het verzoek is genoteerd en vertelt wat de praktijk over de afhandeling heeft afgesproken. Of het recept wordt voorgeschreven, beslist de huisarts.
+
+### Merken patiënten dat ze een AI aan de lijn hebben?
+
+Dat hoort zo. Sinds 2 augustus 2026 moet een beller vanaf het begin weten dat het gesprek met een AI-systeem is. Een [ai telefoonbeantwoorder voor huisartsen](/voice-ai) meldt het in de eerste zin en biedt de keuze om de assistente te spreken.
 
 ## Conclusie: hij is zo goed als je voorwerk
 
-Je hebt geen enorme dataset nodig. Je hebt je praktijkinformatie nodig, de vijftien vragen die je assistente dagelijks herhaalt, je agenda-regels en je terugbelprotocol. Plus die ene woordenlijst die niemand anders kan maken: de medicijnnamen, apotheken en straatnamen die in jouw praktijk voorbijkomen. En daarbovenop de afspraak die alles draagt: de telefonist legt vast en bevestigt, de praktijk beoordeelt.
+Je hebt geen grote dataset nodig. Je hebt je praktijkinformatie nodig, de 15 vragen die je assistente dagelijks beantwoordt, je agendaregels en je terugbelprotocol. Plus die ene woordenlijst die niemand anders kan maken: de medicijnnamen, apotheken en straatnamen van jouw praktijk. En daarbovenop de afspraak die alles draagt: de telefonist legt vast en leest terug, de praktijk beoordeelt.
 
-Jij helpt patiënten, wij regelen de bereikbaarheid. Wil je eerst zien welke oproepen je praktijk nu misloopt en op welke momenten, vraag dan een [gratis ai scan voor huisartsen](/gratis-scan) aan.
+Wil je weten hoe je praktijkwebsite ervoor staat, de plek waar patiënten zoeken voordat ze bellen? Vraag een [gratis ai scan voor huisartsen](/gratis-scan) aan: je krijgt een cijfer op vindbaarheid in Google, conversie, vindbaarheid in AI-zoekmachines en de lokale signalen op je pagina, met de belangrijkste verbeterpunten.
+
+Jij helpt patiënten, wij regelen de bereikbaarheid.
