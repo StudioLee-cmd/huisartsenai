@@ -7,7 +7,7 @@ image: "/images/blog/beeldbellen-inrichten-huisartsenpraktijk.jpg"
 authorSlug: "tim-van-der-lee"
 tags: ["E-Health", "Planning"]
 cluster: "automatisering"
-updated: "2026-12-21"
+updated: "2026-12-28"
 ---
 
 ## In het kort
@@ -111,6 +111,8 @@ De assistente is de spil. Zij biedt beeldbellen aan, plant het in en helpt de pa
 - **Een plan voor twijfelaars:** wie geen goede verbinding heeft of het spannend vindt, krijgt gewoon een afspraak in de praktijk of een telefonisch consult.
 
 Neem de afspraken over beeldconsulten ook op in je [draaiboek voor het inwerken van een waarnemer](/blog/waarnemer-huisarts-inwerken-draaiboek).
+
+Komen verzoeken om een beeldconsult per bericht binnen, spreek dan bij het [sorteren van het postvak](/blog/postvak-trieren-huisartsenpraktijk-uitslagen-post) af wie die verzoeken oppakt.
 
 Voorbeeld: stel dat de assistente op een ochtend 6 vervolgafspraken plant en er 2 als beeldconsult aanbiedt. Dan scheelt dat 2 plekken in de wachtkamer zonder dat er iets aan het spreekuur verandert.
 

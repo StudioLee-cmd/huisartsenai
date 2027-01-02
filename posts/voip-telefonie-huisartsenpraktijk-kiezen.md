@@ -7,7 +7,7 @@ image: "/images/blog/voip-telefonie-huisartsenpraktijk-kiezen.jpg"
 authorSlug: "tim-van-der-lee"
 tags: ["Telefonie", "Vergelijking"]
 cluster: "voice-ai"
-updated: "2026-12-21"
+updated: "2026-12-28"
 ---
 
 Het contract van je telefooncentrale loopt af, of het kastje in de meterkast doet het al twee keer per maand niet. Je moet kiezen, en ineens gaat het over SIP-trunks, hosted PBX, wachtrijen en toestellen. Voor een huisartsenpraktijk is VoIP-telefonie geen IT-detail: het is de voordeur. Via die lijn komen spoedvragen, afspraken, uitslagen en collega's binnen, en de patiënt merkt het meteen als er iets misgaat.
@@ -113,6 +113,8 @@ Zet de datum ook op je website en in de wachtkamer. Merkt een patiënt een klein
 ## Waar een slimme telefonist op aansluit
 
 VoIP is de basis. Daarbovenop kun je een telefonist zetten die opneemt als alle lijnen bezet zijn, de vraag uitvraagt en de beller terugbelt of een bericht klaarzet. Dat werkt alleen als je centrale een oproep kan doorgeven aan zo'n dienst, met het nummer van de beller erbij. Vraag je aanbieder daarom of doorschakelen naar een extern nummer of systeem mogelijk is, en of dat per tijdstip in te stellen is.
+
+Bel bij de proefopstelling zelf naar je praktijk en luister of je [de melding dat je met AI spreekt](/blog/ai-verordening-huisartsenpraktijk-ai-telefonist-chatbot) meteen bij het opnemen hoort.
 
 Een ouderwets antwoordapparaat is daarbij geen goed alternatief. De LHV raadt het gebruik van een ouderwetse telefoonbeantwoorder zelfs sterk af, gezien de mogelijkheden van de huidige telefooncentrales. Hoe een telefonist zich verhoudt tot een voicemail, lees je in [voice ai of voicemail](/blog/voice-ai-vs-voicemail-huisartsenpraktijk). Wil je dat een terugbelverzoek ook in de agenda landt, dan regel je dat met [automatische opvolging](/automatisering).
 

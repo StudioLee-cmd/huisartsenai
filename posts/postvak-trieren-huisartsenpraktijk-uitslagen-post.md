@@ -7,6 +7,7 @@ image: "/images/blog/postvak-trieren-huisartsenpraktijk-uitslagen-post.jpg"
 authorSlug: "tim-van-der-lee"
 tags: ["Administratie", "HIS"]
 cluster: "automatisering"
+updated: "2026-12-28"
 ---
 
 Het is dinsdag, 16.30 uur. Het spreekuur is net klaar en in het HIS-postvak staan 74 berichten: labuitslagen, brieven van de specialist, een ontslagbericht van het ziekenhuis, 3 berichten van de huisartsenpost en een handvol e-consulten. Morgen komen er weer zoveel bij. Wie het postvak elke dag van boven naar beneden afwerkt, raakt achterop zodra er één drukke dag tussen zit. En een bericht dat onderaan blijft hangen, kan precies het bericht zijn waar een patiënt op wacht.
@@ -133,6 +134,8 @@ Staat er nu al een achterstand, dan helpt een plan van 5 werkdagen. Voorbeeld: e
 ### Houd het daarna bij
 
 Reserveer elke werkdag een vast moment voor het postvak, bijvoorbeeld 30 minuten na het ochtendspreekuur en 30 minuten aan het eind van de middag. Zet de bakken als filters in je HIS, zodat iedereen in 1 oogopslag ziet hoeveel er in bak 1 ligt.
+
+Leg bij het [overdragen van het digitale postvak](/blog/digitaal-postvak-huisartsenpraktijk-overdracht-assistente) ook vast wie de openstaande administratieve berichten oppakt als de vaste assistente vrij is.
 
 ## Wat het oplevert voor de telefoon
 
